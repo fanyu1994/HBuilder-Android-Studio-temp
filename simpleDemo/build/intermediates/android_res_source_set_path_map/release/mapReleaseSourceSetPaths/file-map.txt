@@ -1,0 +1,8 @@
+com.example.fanyutest.simpleDemo-pngs-0 /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/build/generated/res/pngs/release
+com.example.fanyutest.simpleDemo-resValues-1 /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/build/generated/res/resValues/release
+com.example.fanyutest.simpleDemo-updated_navigation_xml-2 /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/build/generated/updated_navigation_xml/release
+com.example.fanyutest.simpleDemo-packageReleaseResources-3 /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+com.example.fanyutest.simpleDemo-packageReleaseResources-4 /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+com.example.fanyutest.simpleDemo-release-5 /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/build/intermediates/merged_res/release/mergeReleaseResources
+com.example.fanyutest.simpleDemo-main-6 /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/res
+com.example.fanyutest.simpleDemo-release-7 /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/release/res

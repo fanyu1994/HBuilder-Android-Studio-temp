@@ -1,0 +1,70 @@
+<!-- hybrid/html/gantt-h5/index.html -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>甘特图 H5 页面</title>
+    <!-- 引入 dhtmlx-gantt 样式 -->
+    <link rel="stylesheet" href="./dhtmlx-gantt/dhtmlxgantt.css" />
+    <style>
+      /* 让甘特图占满屏幕 */
+      body,
+      html {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100vh;
+      }
+      #gantt-container-html {
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div>taskData: {{ taskData }}</div>
+    <div id="gantt-container-html"></div>
+
+    <!-- 引入 dhtmlx-gantt 核心 JS -->
+
+    <script type="module">
+      import Gantt from "./dhtmlx-gantt/dhtmlxgantt.es.js";
+      // 初始化甘特图
+      gantt.config.date_format = "%Y-%m-%d"; // 日期格式
+      gantt.init("gantt-container-html");
+
+      // 1. 接收 uni-app 传递的数据（通过 URL 参数或 postMessage）
+      // 方式 1：从 URL 参数获取数据（简单场景）
+      const urlParams = new URLSearchParams(window.location.search);
+      const taskData = urlParams.get("taskData")
+        ? JSON.parse(decodeURIComponent(urlParams.get("taskData")))
+        : {
+            // 默认测试数据
+            data: [
+              { id: 1, text: "任务1", start_date: "2025-12-01", duration: 5 },
+              { id: 2, text: "任务2", start_date: "2025-12-08", duration: 3 },
+            ],
+            links: [{ id: 1, source: 1, target: 2, type: "0" }],
+          };
+
+      // 加载数据到甘特图
+      gantt.parse(taskData);
+
+      // 2. 向 uni-app 发送消息（如任务操作回调）
+      gantt.attachEvent("onAfterTaskUpdate", function (id, task) {
+        // 触发 uni-app 的 web-view 消息监听
+        if (window.parent && window.parent.postMessage) {
+          window.parent.postMessage(
+            {
+              type: "taskUpdated",
+              taskId: id,
+              task: task,
+            },
+            "*"
+          ); // 第二个参数为 uni-app 页面的域名（生产环境建议指定具体域名，避免安全风险）
+        }
+      });
+    </script>
+  </body>
+</html>

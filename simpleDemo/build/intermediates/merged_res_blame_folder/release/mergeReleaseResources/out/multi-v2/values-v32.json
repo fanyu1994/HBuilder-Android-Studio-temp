@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.fanyutest.simpleDemo-mergeReleaseResources-48:/values-v32/values-v32.xml",
+            "map": [
+                {
+                    "source": "/Users/fanyu/.gradle/caches/9.3.1/transforms/a05b6f6de02fd178125edfc57f0611d2/transformed/jetified-lib.5plus.base-release/res/values-v32/values-v32.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "100",
+                        "endLines": "7",
+                        "endColumns": "12",
+                        "endOffsets": "469"
+                    }
+                }
+            ]
+        }
+    ]
+}

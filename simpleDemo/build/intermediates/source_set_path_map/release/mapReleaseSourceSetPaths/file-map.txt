@@ -1,0 +1,19 @@
+com.example.fanyutest.simpleDemo-webkit-1.5.0-0 /Users/fanyu/.gradle/caches/8.13/transforms/111973089ceb186f2ef47badc4feafec/transformed/webkit-1.5.0/res
+com.example.fanyutest.simpleDemo-jetified-lib.5plus.base-release-1 /Users/fanyu/.gradle/caches/8.13/transforms/1bf74d55f284960d7968ca8cee43efea/transformed/jetified-lib.5plus.base-release/res
+com.example.fanyutest.simpleDemo-jetified-android-gif-drawable-1.2.29-2 /Users/fanyu/.gradle/caches/8.13/transforms/40386842dba25c7c5cd0387010d15509/transformed/jetified-android-gif-drawable-1.2.29/res
+com.example.fanyutest.simpleDemo-jetified-drawee-2.5.0-3 /Users/fanyu/.gradle/caches/8.13/transforms/479cc068e60d6ec552ca68d7d0b51050/transformed/jetified-drawee-2.5.0/res
+com.example.fanyutest.simpleDemo-recyclerview-1.1.0-4 /Users/fanyu/.gradle/caches/8.13/transforms/6948665222a36c122314c683f35d4102/transformed/recyclerview-1.1.0/res
+com.example.fanyutest.simpleDemo-core-1.1.0-5 /Users/fanyu/.gradle/caches/8.13/transforms/b6f805fa9664127c7d3d0a5c6ea7bd33/transformed/core-1.1.0/res
+com.example.fanyutest.simpleDemo-jetified-uniapp-v8-release-6 /Users/fanyu/.gradle/caches/8.13/transforms/b779135b0c3543f0354a709bc6d9a10f/transformed/jetified-uniapp-v8-release/res
+com.example.fanyutest.simpleDemo-jetified-glide-4.9.0-7 /Users/fanyu/.gradle/caches/8.13/transforms/bfc5d6303e48dabe2a7fb93049829ec3/transformed/jetified-glide-4.9.0/res
+com.example.fanyutest.simpleDemo-jetified-breakpad-build-release-8 /Users/fanyu/.gradle/caches/8.13/transforms/c33b8b5e8a77f7814ec744866d0d5842/transformed/jetified-breakpad-build-release/res
+com.example.fanyutest.simpleDemo-appcompat-1.1.0-9 /Users/fanyu/.gradle/caches/8.13/transforms/d561be7f3349516ce6c1d6bfba6e0940/transformed/appcompat-1.1.0/res
+com.example.fanyutest.simpleDemo-jetified-appcompat-resources-1.1.0-10 /Users/fanyu/.gradle/caches/8.13/transforms/f4b5523563a2be61837cd33872e7059e/transformed/jetified-appcompat-resources-1.1.0/res
+com.example.fanyutest.simpleDemo-pngs-11 /Users/fanyu/code/HBuilderX/Android-SDK@5.05.82597_20260319 hbuilderx构建包/HBuilder-Integrate-AS/simpleDemo/build/generated/res/pngs/release
+com.example.fanyutest.simpleDemo-resValues-12 /Users/fanyu/code/HBuilderX/Android-SDK@5.05.82597_20260319 hbuilderx构建包/HBuilder-Integrate-AS/simpleDemo/build/generated/res/resValues/release
+com.example.fanyutest.simpleDemo-updated_navigation_xml-13 /Users/fanyu/code/HBuilderX/Android-SDK@5.05.82597_20260319 hbuilderx构建包/HBuilder-Integrate-AS/simpleDemo/build/generated/updated_navigation_xml/release
+com.example.fanyutest.simpleDemo-packageReleaseResources-14 /Users/fanyu/code/HBuilderX/Android-SDK@5.05.82597_20260319 hbuilderx构建包/HBuilder-Integrate-AS/simpleDemo/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+com.example.fanyutest.simpleDemo-packageReleaseResources-15 /Users/fanyu/code/HBuilderX/Android-SDK@5.05.82597_20260319 hbuilderx构建包/HBuilder-Integrate-AS/simpleDemo/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+com.example.fanyutest.simpleDemo-release-16 /Users/fanyu/code/HBuilderX/Android-SDK@5.05.82597_20260319 hbuilderx构建包/HBuilder-Integrate-AS/simpleDemo/build/intermediates/merged_res/release/mergeReleaseResources
+com.example.fanyutest.simpleDemo-main-17 /Users/fanyu/code/HBuilderX/Android-SDK@5.05.82597_20260319 hbuilderx构建包/HBuilder-Integrate-AS/simpleDemo/src/main/res
+com.example.fanyutest.simpleDemo-release-18 /Users/fanyu/code/HBuilderX/Android-SDK@5.05.82597_20260319 hbuilderx构建包/HBuilder-Integrate-AS/simpleDemo/src/release/res
