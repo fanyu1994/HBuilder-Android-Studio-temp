@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.fanyutest.simpleDemo-mergeReleaseResources-48:/values-w1240dp-v13/values-w1240dp-v13.xml",
+            "outputFile": "dev.gtx.hdec.com.simpleDemo-mergeReleaseResources-48:/values-w1240dp-v13/values-w1240dp-v13.xml",
             "map": [
                 {
                     "source": "/Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/res/values-w1240dp/dimens.xml",

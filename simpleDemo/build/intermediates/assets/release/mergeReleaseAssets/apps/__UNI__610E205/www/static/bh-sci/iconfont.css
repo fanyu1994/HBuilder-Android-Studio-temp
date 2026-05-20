@@ -1,0 +1,623 @@
+@font-face {
+  font-family: "bh-sci"; /* Project id 5010862 */
+  src: url('~@/static/bh-sci/iconfont.woff2?t=1757556472277') format('woff2'),
+       url('~@/static/bh-sci/iconfont.woff?t=1757556472277') format('woff'),
+       url('~@/static/bh-sci/iconfont.ttf?t=1757556472277') format('truetype');
+}
+
+.bh-sci {
+  font-family: "bh-sci" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.bh-sci-a-1504Map1:before {
+  content: "\e7b0";
+}
+
+.bh-sci-a-2406Txt4:before {
+  content: "\e737";
+}
+
+.bh-sci-a-2323Printer3:before {
+  content: "\e739";
+}
+
+.bh-sci-a-2307Copy4:before {
+  content: "\e733";
+}
+
+.bh-sci-a-2201Add1:before {
+  content: "\e730";
+}
+
+.bh-sci-a-1201Add1:before {
+  content: "\e743";
+}
+
+.bh-sci-a-2323Printer2:before {
+  content: "\e7ac";
+}
+
+.bh-sci-a-2408Music2:before {
+  content: "\e7ad";
+}
+
+.bh-sci-a-2406Txt3:before {
+  content: "\e7ae";
+}
+
+.bh-sci-a-2101Up-circle3:before {
+  content: "\e7af";
+}
+
+.bh-sci-a-2307Copy3:before {
+  content: "\e7ab";
+}
+
+.bh-sci-a-2406Txt2:before {
+  content: "\e7a4";
+}
+
+.bh-sci-a-2408Music1:before {
+  content: "\e7a5";
+}
+
+.bh-sci-a-2101Up-circle1:before {
+  content: "\e7a6";
+}
+
+.bh-sci-a-2101Up-circle2:before {
+  content: "\e7a7";
+}
+
+.bh-sci-a-2307Copy1:before {
+  content: "\e7a8";
+}
+
+.bh-sci-a-2323Printer1:before {
+  content: "\e7a9";
+}
+
+.bh-sci-a-2307Copy2:before {
+  content: "\e7aa";
+}
+
+.bh-sci-a-2406Txt1:before {
+  content: "\e7a3";
+}
+
+.bh-sci-a-1116Top:before {
+  content: "\e7a2";
+}
+
+.bh-sci-a-1507Robot:before {
+  content: "\e79f";
+}
+
+.bh-sci-a-1506Ai:before {
+  content: "\e7a0";
+}
+
+.bh-sci-a-1402Attachment:before {
+  content: "\e7a1";
+}
+
+.bh-sci-a-2408Music:before {
+  content: "\e79e";
+}
+
+.bh-sci-a-2406Txt:before {
+  content: "\e76d";
+}
+
+.bh-sci-a-2101Up-circle:before {
+  content: "\e79d";
+}
+
+.bh-sci-a-2307Copy:before {
+  content: "\e79c";
+}
+
+.bh-sci-a-2323Printer:before {
+  content: "\e75e";
+}
+
+.bh-sci-a-1504Map:before {
+  content: "\e791";
+}
+
+.bh-sci-a-1506Microphone:before {
+  content: "\e799";
+}
+
+.bh-sci-a-2104Right-circle:before {
+  content: "\e78c";
+}
+
+.bh-sci-a-2103Left-circle:before {
+  content: "\e78d";
+}
+
+.bh-sci-a-2102Down-circle:before {
+  content: "\e79b";
+}
+
+.bh-sci-a-2510Todo:before {
+  content: "\e76e";
+}
+
+.bh-sci-a-2316Download-two:before {
+  content: "\e770";
+}
+
+.bh-sci-a-2319Unlock:before {
+  content: "\e771";
+}
+
+.bh-sci-a-2315Upload-two:before {
+  content: "\e773";
+}
+
+.bh-sci-a-2314Folder-download:before {
+  content: "\e777";
+}
+
+.bh-sci-a-2321Eye-invisible:before {
+  content: "\e779";
+}
+
+.bh-sci-a-2318Lock:before {
+  content: "\e77d";
+}
+
+.bh-sci-a-2305File-search:before {
+  content: "\e781";
+}
+
+.bh-sci-a-2303Setting:before {
+  content: "\e783";
+}
+
+.bh-sci-a-2413Folder-Unknow:before {
+  content: "\e785";
+}
+
+.bh-sci-a-2411Unknow:before {
+  content: "\e787";
+}
+
+.bh-sci-a-2410Picture:before {
+  content: "\e788";
+}
+
+.bh-sci-a-2401Pdf:before {
+  content: "\e789";
+}
+
+.bh-sci-a-2405Data:before {
+  content: "\e78a";
+}
+
+.bh-sci-a-2403Ppt:before {
+  content: "\e78b";
+}
+
+.bh-sci-a-2204Check-circle:before {
+  content: "\e74e";
+}
+
+.bh-sci-a-2203Warning:before {
+  content: "\e74f";
+}
+
+.bh-sci-a-2202Remove:before {
+  content: "\e750";
+}
+
+.bh-sci-a-2208Clock-circle:before {
+  content: "\e751";
+}
+
+.bh-sci-a-2205Close-circle:before {
+  content: "\e759";
+}
+
+.bh-sci-a-2201Add:before {
+  content: "\e762";
+}
+
+.bh-sci-a-2206Question-circle:before {
+  content: "\e763";
+}
+
+.bh-sci-a-2207Information:before {
+  content: "\e766";
+}
+
+.bh-sci-a-2504Data-screen:before {
+  content: "\e768";
+}
+
+.bh-sci-a-2508Buy:before {
+  content: "\e76c";
+}
+
+.bh-sci-a-1201Add:before {
+  content: "\e79a";
+}
+
+.bh-sci-a-1401Todo:before {
+  content: "\e740";
+}
+
+.bh-sci-a-1304Delete:before {
+  content: "\e741";
+}
+
+.bh-sci-a-1305Clear:before {
+  content: "\e747";
+}
+
+.bh-sci-a-1323Save:before {
+  content: "\e76a";
+}
+
+.bh-sci-a-1309Copy:before {
+  content: "\e78e";
+}
+
+.bh-sci-a-1303Setting:before {
+  content: "\e78f";
+}
+
+.bh-sci-a-1503Site:before {
+  content: "\e790";
+}
+
+.bh-sci-a-1216Calendar:before {
+  content: "\e792";
+}
+
+.bh-sci-a-1202Remove-one:before {
+  content: "\e793";
+}
+
+.bh-sci-a-1206Question-Circle:before {
+  content: "\e794";
+}
+
+.bh-sci-a-1207Information:before {
+  content: "\e795";
+}
+
+.bh-sci-a-1208Time:before {
+  content: "\e796";
+}
+
+.bh-sci-a-1204Check-Circle:before {
+  content: "\e797";
+}
+
+.bh-sci-a-1205Close-circle:before {
+  content: "\e798";
+}
+
+.bh-sci-a-2317upload-filled:before {
+  content: "\e776";
+}
+
+.bh-sci-a-2312Download:before {
+  content: "\e778";
+}
+
+.bh-sci-a-2320Eye:before {
+  content: "\e77a";
+}
+
+.bh-sci-a-2308File-add:before {
+  content: "\e77b";
+}
+
+.bh-sci-a-2313Folder-upload:before {
+  content: "\e77c";
+}
+
+.bh-sci-a-2309Folder-Add:before {
+  content: "\e77e";
+}
+
+.bh-sci-a-2322Star:before {
+  content: "\e77f";
+}
+
+.bh-sci-a-2304Delete:before {
+  content: "\e780";
+}
+
+.bh-sci-a-2302Draft:before {
+  content: "\e782";
+}
+
+.bh-sci-a-2301Edit:before {
+  content: "\e784";
+}
+
+.bh-sci-a-2306Filter:before {
+  content: "\e786";
+}
+
+.bh-sci-a-2407Link:before {
+  content: "\e765";
+}
+
+.bh-sci-a-2412Folder:before {
+  content: "\e767";
+}
+
+.bh-sci-a-2409Video:before {
+  content: "\e769";
+}
+
+.bh-sci-a-2402Word:before {
+  content: "\e76b";
+}
+
+.bh-sci-a-2404Excel:before {
+  content: "\e76f";
+}
+
+.bh-sci-a-2324Code:before {
+  content: "\e772";
+}
+
+.bh-sci-a-2311Upload:before {
+  content: "\e774";
+}
+
+.bh-sci-a-2310Save:before {
+  content: "\e775";
+}
+
+.bh-sci-a-2509Organise:before {
+  content: "\e75a";
+}
+
+.bh-sci-a-2506Alert:before {
+  content: "\e75b";
+}
+
+.bh-sci-a-2503Mark:before {
+  content: "\e75c";
+}
+
+.bh-sci-a-2502System:before {
+  content: "\e75d";
+}
+
+.bh-sci-a-2501Home:before {
+  content: "\e75f";
+}
+
+.bh-sci-a-2507Data-sheet:before {
+  content: "\e760";
+}
+
+.bh-sci-a-2511User:before {
+  content: "\e761";
+}
+
+.bh-sci-a-2505Trend:before {
+  content: "\e764";
+}
+
+.bh-sci-a-2108caret-right:before {
+  content: "\e753";
+}
+
+.bh-sci-a-2111Sort:before {
+  content: "\e754";
+}
+
+.bh-sci-a-2110Small-screen:before {
+  content: "\e755";
+}
+
+.bh-sci-a-2109Full-screen:before {
+  content: "\e756";
+}
+
+.bh-sci-a-2107caret-right:before {
+  content: "\e757";
+}
+
+.bh-sci-a-2105caret-down:before {
+  content: "\e758";
+}
+
+.bh-sci-a-2106caret-down:before {
+  content: "\e752";
+}
+
+.bh-sci-a-1217Organization:before {
+  content: "\e74c";
+}
+
+.bh-sci-a-1213more:before {
+  content: "\e74d";
+}
+
+.bh-sci-a-1218Unpin:before {
+  content: "\e745";
+}
+
+.bh-sci-a-1214Drag:before {
+  content: "\e746";
+}
+
+.bh-sci-a-1210Warning:before {
+  content: "\e748";
+}
+
+.bh-sci-a-1212Close:before {
+  content: "\e749";
+}
+
+.bh-sci-a-1215loading:before {
+  content: "\e728";
+}
+
+.bh-sci-a-1211Check:before {
+  content: "\e74a";
+}
+
+.bh-sci-a-1209Minus:before {
+  content: "\e74b";
+}
+
+.bh-sci-a-1103Up:before {
+  content: "\e708";
+}
+
+.bh-sci-a-1101Left:before {
+  content: "\e709";
+}
+
+.bh-sci-a-1102Right:before {
+  content: "\e70a";
+}
+
+.bh-sci-a-1111Full-screen:before {
+  content: "\e70b";
+}
+
+.bh-sci-a-1108Double-right:before {
+  content: "\e70c";
+}
+
+.bh-sci-a-1106Arrow-down:before {
+  content: "\e70d";
+}
+
+.bh-sci-a-1107Double-left:before {
+  content: "\e70e";
+}
+
+.bh-sci-a-1112Small-screen:before {
+  content: "\e70f";
+}
+
+.bh-sci-a-1109Left1:before {
+  content: "\e710";
+}
+
+.bh-sci-a-1110Right1:before {
+  content: "\e711";
+}
+
+.bh-sci-a-1114Fold2:before {
+  content: "\e712";
+}
+
+.bh-sci-a-1113Fold1:before {
+  content: "\e713";
+}
+
+.bh-sci-a-1104Down:before {
+  content: "\e714";
+}
+
+.bh-sci-a-1105Arrow-up:before {
+  content: "\e715";
+}
+
+.bh-sci-a-1115Fold3:before {
+  content: "\e716";
+}
+
+.bh-sci-a-1203Warning:before {
+  content: "\e71d";
+}
+
+.bh-sci-a-1312Upload:before {
+  content: "\e729";
+}
+
+.bh-sci-a-1313Download:before {
+  content: "\e72a";
+}
+
+.bh-sci-a-1315Import:before {
+  content: "\e72b";
+}
+
+.bh-sci-a-1321Print:before {
+  content: "\e72c";
+}
+
+.bh-sci-a-1308searchmode1:before {
+  content: "\e72d";
+}
+
+.bh-sci-a-1314Export:before {
+  content: "\e72e";
+}
+
+.bh-sci-a-1301Edit1:before {
+  content: "\e72f";
+}
+
+.bh-sci-a-1316Lock:before {
+  content: "\e731";
+}
+
+.bh-sci-a-1317Unlock:before {
+  content: "\e732";
+}
+
+.bh-sci-a-1311list:before {
+  content: "\e734";
+}
+
+.bh-sci-a-1310Plus:before {
+  content: "\e735";
+}
+
+.bh-sci-a-1320Star:before {
+  content: "\e736";
+}
+
+.bh-sci-a-1306Search:before {
+  content: "\e738";
+}
+
+.bh-sci-a-1302Edit2:before {
+  content: "\e73b";
+}
+
+.bh-sci-a-1322Code:before {
+  content: "\e73c";
+}
+
+.bh-sci-a-1307Reload:before {
+  content: "\e73d";
+}
+
+.bh-sci-a-1318eyeline:before {
+  content: "\e73e";
+}
+
+.bh-sci-a-1319eye-close:before {
+  content: "\e73f";
+}
+
+.bh-sci-a-1502User:before {
+  content: "\e742";
+}
+
+.bh-sci-a-1501bell:before {
+  content: "\e744";
+}
+

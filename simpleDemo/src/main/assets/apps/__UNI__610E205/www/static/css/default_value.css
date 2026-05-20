@@ -1,0 +1,654 @@
+/* -----补充样式-----开始----- */
+/* 横向栅格布局间距 */
+.lcdp_axe .jxd_ins_uniGridContainer .jxd-grid-item {
+    border-style: solid;
+    border-color: transparent;
+}
+/* -----补充样式-----结束----- */
+
+/*根组件默认样式*/
+.lcdp_axe.jxd_ins_BaseMobilePage{background-color: #fff;}
+
+/*标签组件的默认样式*/
+.lcdp_axe .jxd_ins_uniLabel{width: 99px; height: 34px; color: #505960; font-size: 14px; line-height: 30px;
+    word-break: break-all; text-align: left; justify-content: left; align-items: center;
+    background-color: transparent; display: flex; padding: 0 8px;}
+.lcdp_axe .jxd_ins_uniLabel .jxd-shear{white-space: nowrap;overflow: hidden;text-overflow: ellipsis;}
+.lcdp_axe .jxd_ins_uniLabel .required{color: red}
+
+/*单行文本组件的默认样式*/
+.lcdp_axe .jxd_ins_uniInput{height: 34px; background-color: #fff; width: 276px;}
+.lcdp_axe .jxd_ins_uniInput .uni-easyinput{height: 100%;}
+.lcdp_axe .jxd_ins_uniInput .uni-easyinput__placeholder-class{font-size: 14px; color: var(--c-placeholderIconColor);}
+.lcdp_axe .jxd_ins_uniInput .uni-easyinput__content{padding: 0 16px; height: inherit;background-color: transparent; border: none;}
+.lcdp_axe .jxd_ins_uniInput .uni-easyinput__content-input{padding: 0!important;background: transparent; height: inherit;font-size: 14px;color: #505960}
+.lcdp_axe .jxd_ins_uniInput .input-limit:after{content: attr(data-maxnum);position: relative;right: 16px; font-size: 12px; color: #C2C7CC;}
+.lcdp_axe .jxd_ins_uniInput .input-limit{display: flex;align-items: center;}
+/*  单行文本组件 -- 禁用样式*/
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniInput.is-disabled.jxd-disabled-uni-input{background-color: var(--c-lineAreaColor);border: unset}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniInput.is-disabled .uni-easyinput__placeholder-class{font-size: 14px;}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniInput.is-disabled .uni-easyinput__placeholder-class,
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniInput.is-disabled .uni-easyinput__content-input{color: var(--c-placeholderIconColor)!important;}
+/* 单行文本组件 -- 校验错误*/
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniInput.checkBad{border: 1px solid var(--c-dangerColor);}
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniInput.checkBad .uni-easyinput__content-input{color: var(--c-dangerColor);}
+
+/*  多行文本组件 -- 处理uni-app组件库源码多行文本组件宽度写死导致设置横向占满不生效的问题*/
+.lcdp_axe uni-textarea{width: 100%;}
+/*多行文本组件的默认样式*/
+.lcdp_axe .jxd_ins_uniTextarea{height: 89px;background-color: #fff; width: 276px;padding: 0 16px;}
+.lcdp_axe .jxd_ins_uniTextarea .textarea-placeholder{color: #C2C7CC;font-size: 14px; line-height: 30px;}
+.lcdp_axe .jxd_ins_uniTextarea textarea{font-size: 14px;line-height: 30px;color: #505960;}
+.lcdp_axe .jxd_ins_uniTextarea .txt-area-limit:after{content: attr(data-maxnum);position: absolute;right: 5px;bottom: 0px; font-size: 12px; color: #C2C7CC;}
+/*  多行文本组件 -- 禁用样式*/
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniTextarea.is-disabled.jxd-disabled-uni-textarea{background-color: var(--c-lineAreaColor);border: unset}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniTextarea.is-disabled.jxd-disabled-uni-textarea .textarea-placeholder,
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniTextarea.is-disabled.jxd-disabled-uni-textarea .uni-textarea-textarea{color: var(--c-placeholderIconColor)!important;}
+/*  多行文本组件 -- 校验错误*/
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniTextarea.checkBad{border: 1px solid var(--c-dangerColor);}
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniTextarea.checkBad .uni-textarea-textarea,
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniTextarea.checkBad textarea{color: var(--c-dangerColor)!important;}
+
+/*按钮组件的默认样式*/
+.lcdp_axe .jxd_ins_uniButton{width: 343px;height: 44px;font-size: 14px;border-radius: 22px;background: #0D8EFF;color: #fff;padding: 0}
+uni-button{margin: unset}
+uni-button:after{border: unset;}
+/* #ifdef MP-WEIXIN*/
+button::after{border: unset;}
+/*#endif*/
+/*按钮组件的禁用样式*/
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniButton.is-disabled.jxd-disabled-uni-button{background-color: var(--c-lineAreaColor);border: unset;color: var(--c-placeholderIconColor)!important;}
+
+/*数字组件的默认样式*/
+.lcdp_axe .jxd_ins_uniStepper{width: 132px; height: 34px;background-color: #fff; display: flex;}
+.lcdp_axe .jxd_ins_uniStepper .uni-numbox-btns{width: 34px; height: 34px; background: #FFFFFF; padding: 0;}
+.lcdp_axe .jxd_ins_uniStepper .uni-numbox__value{width: 48px; height: auto; background: #FFFFFF; text-align: center;margin: 0; padding: 0 8px; font-size: 14px; color: var(--theme-mainText-color) !important;}
+/* .lcdp_axe .jxd_ins_uniStepper .uni-numbox__minus { border-radius: 5px 0 0 5px;}
+.lcdp_axe .jxd_ins_uniStepper .uni-numbox__plus { border-radius: 0 5px 5px 0;} */
+/*  数字组件 -- 禁用样式*/
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniStepper.is-disabled.jxd-disabled-uni-stepper{background-color: var(--c-lineAreaColor);}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniStepper.is-disabled.jxd-disabled-uni-stepper .uni-numbox-btns,
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniStepper.is-disabled.jxd-disabled-uni-stepper .uni-numbox__value{background-color: var(--c-lineAreaColor)!important;border: unset;font-size: 14px;color: var(--c-placeholderIconColor)!important;}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniStepper.is-disabled.jxd-disabled-uni-stepper .uni-numbox-btns .uni-numbox--disabled{color: var(--c-placeholderIconColor)!important;}
+/*  数字组件 -- 校验错误*/
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniStepper.checkBad .uni-numbox__minus,
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniStepper.checkBad .uni-numbox__value,
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniStepper.checkBad .uni-numbox__plus{border: 1px solid var(--c-dangerColor);}
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniStepper.checkBad .uni-numbox__minus{border-right: 0;}
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniStepper.checkBad .uni-numbox__plus{border-left: 0;}
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniStepper.checkBad .uni-numbox__value{color: var(--c-dangerColor) !important;}
+
+/*财务计数组件的默认样式*/
+.lcdp_axe .jxd_ins_uniFinancialCounter{width: 276px; height: 34px; padding: 0 16px; background-color: #FFFFFF; line-height: unset;}
+.lcdp_axe .jxd_ins_uniFinancialCounter .financial-input{font-size: 14px;color: var(--theme-mainText-color);}
+.lcdp_axe .jxd_ins_uniFinancialCounter .financial-placeholder{color: var(--c-placeholderIconColor); font-size: 14px;}
+.lcdp_axe .jxd_ins_uniFinancialCounter uni-mobile-financial,
+.lcdp_axe .jxd_ins_uniFinancialCounter input{height: 100%; width: 100%; background: transparent;}
+/*  财务计数组件 -- 禁用样式*/
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniFinancialCounter.is-disabled.jxd-disabled-uni-financial{background-color: var(--c-lineAreaColor);border: unset;align-items: center}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniFinancialCounter.is-disabled .financial-placeholder{font-size: 14px;}
+.lcdp_axe.jxd_ins_BaseMobilePage.jxd_ins_BaseMobilePage .jxd_ins_uniFinancialCounter.is-disabled .financial-placeholder,
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniFinancialCounter.is-disabled .uni-input-wrapper{color: var(--c-placeholderIconColor)!important;}
+/*  财务计数组件 -- 校验错误*/
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniFinancialCounter.checkBad{border: 1px solid var(--c-dangerColor);}
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniFinancialCounter.checkBad .financial-input{color: var(--c-dangerColor);}
+
+/*时间选择组件的默认样式*/
+.lcdp_axe .jxd_uni_dateTimePicker{width: 276px;height: 34px;}
+.lcdp_axe .jxd_uni_dateTimePicker{background-color: #FFFFFF; display: flex!important; align-items: center;}
+.lcdp_axe .jxd_uni_dateTimePicker .uni-date-editor,
+.lcdp_axe .jxd_uni_dateTimePicker .uni-date-editor--x,
+.lcdp_axe .jxd_uni_dateTimePicker .uni-date-x,
+.lcdp_axe .jxd_uni_dateTimePicker .uni-date__x-input,
+.lcdp_axe .jxd_uni_dateTimePicker .uni-input-wrapper,
+.lcdp_axe .jxd_uni_dateTimePicker .uni-input-input{height: inherit;width: inherit}
+.lcdp_axe .jxd_uni_dateTimePicker .uni-date-x.uni-date-single{padding: 0 16px; flex-direction:row-reverse; border-radius: unset; background-color: transparent;}
+.lcdp_axe .jxd_uni_dateTimePicker .uni-icons{font-size: 17px!important; color: var(--c-placeholderIconColor)!important;}
+.lcdp_axe .jxd_uni_dateTimePicker .uni-date-x--border{box-sizing: unset; border-radius: unset; border: none;}
+.lcdp_axe .jxd_uni_dateTimePicker .uni-date__x-input{padding: unset; color: var(--c-mainTxtColor); font-size: 14px;white-space: nowrap;overflow: hidden;}
+.lcdp_axe .jxd_uni_dateTimePicker .fill{display: flex;align-items: center;}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_uni_dateTimePicker .uni-date-placeholder .uni-date .uni-date__x-input{color: #C2C7CC;text-align: left;font-size: 14px;font-weight: normal;}
+/*  时间选择组件 -- 禁用样式*/
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_uni_dateTimePicker.is-disabled.jxd-disabled-uni-datetime{background-color: var(--c-lineAreaColor);border: unset}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_uni_dateTimePicker.is-disabled.jxd-disabled-uni-datetime .uni-date__x-input{color: var(--c-placeholderIconColor);}
+/*  时间选择组件 -- 校验错误*/
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_uni_dateTimePicker.checkBad{border: 1px solid var(--c-dangerColor);}
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_uni_dateTimePicker.checkBad .uni-date__x-input{color: var(--c-dangerColor);}
+
+/*下拉框组件的默认样式*/
+.lcdp_axe .jxd_ins_uniSelect{height: 34px;width:276px;background-color: #fff;z-index: 3;}
+.lcdp_axe .jxd_ins_uniSelect .uni-select__input-box{width: 100%;}
+.lcdp_axe .jxd_ins_uniSelect .uni-stat-box,
+.lcdp_axe .jxd_ins_uniSelect .uni-select,
+.lcdp_axe .jxd_ins_uniSelect .uni-select__input-box{height: inherit;}
+.lcdp_axe .jxd_ins_uniSelect.jxd_ins_uniSelect{width: 276px;}
+.lcdp_axe .jxd_ins_uniSelect .uni-stat__select{height: 100%;}
+.lcdp_axe .jxd_ins_uniSelect .uni-select{box-sizing: unset;border-radius: unset;border: none;}
+.lcdp_axe .jxd_ins_uniSelect .uni-select__input-text.uni-select__input-placeholder{height: auto;font-size: 14px!important;color: var(--c-placeholderIconColor)!important;font-style: unset!important;font-weight: unset!important;letter-spacing: unset!important;text-decoration: none!important;text-overflow: unset;}
+.lcdp_axe .jxd_ins_uniSelect .uni-select__input-text :not(.uni-select__input-placeholder){font-size: 14px;color: var(--theme-mainText-color);}
+.lcdp_axe .jxd_ins_uniSelect .uni-select__selector-item{font-size: 14px;color: var(--theme-mainText-color);}
+.lcdp_axe .jxd_ins_uniSelect .uni-select{width: auto;padding: 0 16px;}
+.lcdp_axe .jxd_ins_uniSelect .uni-icons{font-size: 17px!important;color: var(--c-placeholderIconColor)!important;}
+.lcdp_axe.jxd_ins_BaseMobilePage.jxd_additional .jxd_ins_uniSelect .uni-select__input-placeholder.uni-select__input-text{text-align: left;}
+/*  下拉框组件 -- 禁用样式*/
+.uni-select--disabled{background: unset!important;}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniSelect.is-disabled.jxd-disabled-uni-select{background-color: var(--c-lineAreaColor);border: unset}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniSelect.is-disabled .uni-select__input-placeholder{font-size: 14px;}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniSelect.is-disabled .uni-select__input-text,
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd-select-mobile.jxd_ins_uniSelect.is-disabled .uni-stat__select .uni-select__input-placeholder{color: var(--c-placeholderIconColor)!important;}
+/*  下拉框组件 -- 校验错误*/
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniSelect.checkBad{border: 1px solid var(--c-dangerColor);}
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniSelect.checkBad .uni-select__input-text{color: var(--c-dangerColor);}
+
+/*级联选择组件的默认样式*/
+.lcdp_axe .jxd_ins_uniCascader{width: 276px; height: 34px; background-color: #fff;display: flex;align-items: center;padding: 0 16px;}
+.lcdp_axe .jxd_ins_uniCascader .uni-data-tree,
+.lcdp_axe .jxd_ins_uniCascader .uni-data-tree .uni-data-tree-input{height: 100%;}
+.lcdp_axe .jxd_ins_uniCascader .uni-data-pickerview .selected-area{flex: none;}
+.lcdp_axe .jxd_ins_uniCascader .arrow-area .input-arrow{width: 100%; height: 100%;}
+.lcdp_axe .jxd_ins_uniCascader .uni-data-tree .input-value .selected-list{width: 100%;}
+.lcdp_axe .jxd_ins_uniCascader .uni-data-tree .input-value .selected-item{margin: 0;}
+.lcdp_axe .jxd_ins_uniCascader .arrow-area{transform-origin: bottom; padding-left: 9px; width: 18px;height: 9px;border-color: var(--c-placeholderIconColor);}
+.lcdp_axe .jxd_ins_uniCascader .input-value-border{height: inherit;border: none;border-radius: unset;padding: unset;}
+.lcdp_axe .jxd_ins_uniCascader .selected-area.placeholder{font-size: 14px;color: var(--c-placeholderIconColor);align-items: center;}
+.lcdp_axe .jxd_ins_uniCascader .selected-list,
+.lcdp_axe .jxd_ins_uniCascader .text-color,
+.lcdp_axe .jxd_ins_uniCascader .uni-data-tree-dialog{font-size: 14px;color: var(--theme-mainText-color);}
+/*  级联选择组件 -- 禁用样式*/
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniCascader.is-disabled.jxd-disabled-uni-cascader{background-color: var(--c-lineAreaColor);border: unset}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniCascader.is-disabled .selected-area.placeholder{font-size: 14px;}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniCascader.is-disabled .selected-area.placeholder,
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniCascader.is-disabled  .uni-data-tree-input .selected-list .text-color,
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniCascader.is-disabled  .uni-data-tree-input .selected-list .input-split-line{color: var(--c-placeholderIconColor)!important;}
+/*  级联选择组件 -- 校验错误*/
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniCascader.checkBad{border: 1px solid var(--c-dangerColor);}
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniCascader.checkBad .uni-data-tree-input .selected-list .text-color{color: var(--c-dangerColor);}
+
+/*单选框组的默认样式*/
+.lcdp_axe .jxd_ins_uniRadioGroup{width: 276px; height: 34px; padding: 4px 16px 0px 16px;}
+.lcdp_axe .jxd_ins_uniRadioGroup .uni-data-checklist { height: 100%;}
+.lcdp_axe .jxd_ins_uniRadioGroup .uni-data-checklist .checklist-group .checklist-box .checklist-content .checklist-text{color: var(--theme-mainText-color)!important;}
+.lcdp_axe .jxd_ins_uniRadioGroup .uni-data-checklist .checklist-group .checklist-box .radio__inner{background: transparent;width: 20px; height: 20px; border-color: #505960;border-radius: 50%!important;}
+.lcdp_axe .jxd_ins_uniRadioGroup .uni-data-checklist .checklist-group .checklist-box.is-checked .radio__inner .radio__inner-icon{width: 70%!important;height: 70%!important;border-radius: 50%!important;}
+.lcdp_axe .jxd_ins_uniRadioGroup.jxd-mobile-radio-group .uni-data-checklist .checklist-group .checklist-box.is--default.is-checked .radio__inner{border-color: #0D8EFF!important;}
+.lcdp_axe .jxd_ins_uniRadioGroup .uni-data-checklist .checklist-group .checklist-box{flex-grow: 1; margin-right: 0!important;}
+/*  单选框组组件 -- 禁用样式*/
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniRadioGroup.is-disabled.jxd-disabled-uni-radio{background-color: var(--c-lineAreaColor);border: unset;}
+.lcdp_axe.jxd_additional.jxd_ins_BaseMobilePage .jxd_ins_uniRadioGroup.is-disabled.jxd-disabled-uni-radio .uni-data-checklist .checklist-group .checklist-box .checklist-text{font-size: 14px;color: var(--c-placeholderIconColor)!important;}
+/*  单选框组组件 -- 校验错误*/
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniRadioGroup.checkBad{border: 1px solid var(--c-dangerColor);}
+
+/*复选框组的默认样式*/
+.lcdp_axe .jxd_ins_uniCheckBoxGroup{width: 276px; height: 34px; padding: 4px 16px;}
+.lcdp_axe .jxd_ins_uniCheckBoxGroup .uni-data-checklist { height: 100%;}
+.lcdp_axe .jxd_ins_uniCheckBoxGroup .uni-data-checklist .checklist-group .checklist-box .checklist-content .checklist-text{color: var(--theme-mainText-color) !important;}
+.lcdp_axe .jxd_ins_uniCheckBoxGroup .uni-data-checklist .checklist-group .checklist-box.is-checked .checkbox__inner .checkbox__inner-icon{background: transparent; width: 25%!important; height: 50%!important; top: 15%!important; left: 35%!important;opacity: 1!important;}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniCheckBoxGroup.jxd-mobile-checkbox-group .uni-data-checklist .checklist-group .checklist-box.is-checked .checkbox__inner{border-color: #0D8EFF!important;}
+.lcdp_axe .jxd_ins_uniCheckBoxGroup .uni-data-checklist .checklist-group .checklist-box .checkbox__inner{background: transparent; width: 20px; height: 20px;}
+.lcdp_axe .jxd_ins_uniCheckBoxGroup .uni-data-checklist .checklist-group .checklist-box{flex-grow: 1; margin-right: 0!important;}
+/*  复选框组组件 -- 禁用样式*/
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniCheckBoxGroup.is-disabled.jxd-disabled-uni-checkbox{background-color: var(--c-lineAreaColor);border: unset}
+.lcdp_axe.jxd_additional.jxd_ins_BaseMobilePage .jxd_ins_uniCheckBoxGroup.is-disabled .uni-data-checklist .checklist-group .checklist-box .checklist-content .checklist-text{font-size: 14px;color: var(--c-placeholderIconColor)!important;}
+/*  复选框组组件 -- 校验错误*/
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniCheckBoxGroup.checkBad{border: 1px solid var(--c-dangerColor);}
+
+/*搜索框组件的样式*/
+.lcdp_axe .jxd-search-uni{width: 343px; height: 34px;}
+.lcdp_axe .jxd-search-uni uni-search-bar,
+.lcdp_axe .jxd-search-uni .uni-searchbar{width: 100%; height: 100%;padding: 0;}
+.lcdp_axe .jxd-search-uni .uni-searchbar__box{ padding: 8px 10px; height: 100%; width: 100%; background-color: transparent!important;}
+.lcdp_axe .jxd-search-uni .uni-input-placeholder{color: var(--c-placeholderIconColor);}
+.lcdp_axe .jxd-search-uni .uni-searchbar__box-search-input,
+.lcdp_axe .jxd-search-uni .uni-searchbar__text-placeholder{ flex-grow: 1; margin-left: 10px;}
+.lcdp_axe .jxd-search-uni .uni-searchbar__box-icon-search{padding: 0;}
+.lcdp_axe .jxd-search-uni .uni-searchbar__box-search-input{ color: var(--theme-mainText-color); background-color: transparent;}
+/*  搜索框组件 -- 禁用样式*/
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd-search-uni.is-disabled.jxd-disabled-uni-search{background-color: var(--c-lineAreaColor);border: unset}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd-search-uni.is-disabled .uni-input-placeholder{font-size: 14px;}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd-search-uni.is-disabled .uni-input-placeholder{color: var(--c-placeholderIconColor)!important;}
+
+/*图片上传组件的样式*/
+.lcdp_axe .jxd-mobile-img-upload.jxd_uni_img_upload{width: 107px;height: 107px;background-color: #fff;}
+/*  图片上传组件 -- 禁用样式*/
+.lcdp_axe .jxd-mobile-img-upload.jxd_uni_img_upload.is-disabled.jxd-disabled-uni-imgupload{background-color: var(--c-lineAreaColor);}
+.lcdp_axe .jxd-mobile-img-upload.jxd_uni_img_upload.is-disabled.jxd-disabled-uni-imgupload .uni-img-upload-item{background-color: var(--c-defaultBg);}
+/*  图片上传组件 -- 校验错误*/
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd-mobile-img-upload.checkBad{border: 1px solid var(--c-dangerColor);}
+/*  用户选择组件 -- 校验错误*/
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd-uni-personChoose.checkBad{border: 1px solid var(--c-dangerColor);}
+/*带标签文本框组件的样式*/
+.lcdp_axe .jxd-inputWithLabel-uni{width: 375px;height: 34px;background-color: #FFFFFF}
+.lcdp_axe .jxd-inputWithLabel-uni .label-inner-div{display: flex;align-items: center;width: 22%;font-size: 14px;color: #505960}
+.lcdp_axe .jxd-inputWithLabel-uni .uni-easyinput__content{border: none;border-radius: unset;background-color: unset!important;}
+.lcdp_axe .jxd-inputWithLabel-uni .uni-easyinput__content-input{padding: unset!important;}
+.lcdp_axe .jxd-inputWithLabel-uni .uni-input-placeholder{font-size: 14px;color: #C2C7CC;height: auto;}
+.lcdp_axe .jxd-inputWithLabel-uni .uni-input-input{font-size: 14px;color: #505960;}
+.lcdp_axe .jxd-inputWithLabel-uni .uni-icons{font-size: 18px!important;color: #C2C7CC!important;}
+
+/*数据选择组件的样式*/
+.lcdp_axe .jxd-dataselect-uni{width: 276px;height: 34px;}
+.lcdp_axe .jxd-dataselect-uni .uni-easyinput{height: 100%}
+.lcdp_axe .jxd-dataselect-uni .uni-easyinput__content{padding: 0 16px 0 16px;height: inherit;border: none;border-radius: unset;background-color: transparent!important;}
+.lcdp_axe .jxd-dataselect-uni .uni-easyinput__content-input{padding: unset!important;pointer-events: none;height: inherit;font-size: 14px;color: #505960;}
+.lcdp_axe .jxd-dataselect-uni .uni-easyinput__placeholder-class{font-size: 14px;color: #C2C7CC;}
+.lcdp_axe .jxd-dataselect-uni .uni-icons{font-size: 18px!important;color: #C2C7CC!important;}
+/*  数据选择组件 -- 禁用样式*/
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd-dataselect-uni.is-disabled.jxd-disabled-uni-dataselect{background-color: var(--c-lineAreaColor);border: unset}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd-dataselect-uni.is-disabled .uni-easyinput__placeholder-class{font-size: 14px;}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd-dataselect-uni.is-disabled .uni-easyinput__placeholder-class{color: var(--c-placeholderIconColor)!important;}
+/* 数据选择组件 -- 校验错误*/
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd-dataselect-uni.checkBad{border: 1px solid var(--c-dangerColor);}
+
+
+/*标签组组件的样式*/
+.lcdp_axe .jxd-uni-label-group.default{width: 276px;height: 34px;display: flex;}
+
+/*按钮组组件的样式*/
+.lcdp_axe .jxd-uni-button-group{width: 264px;height: 34px;padding: 0 10px 0 0;overflow: unset!important;}
+.lcdp_axe .jxd-uni-button-group .uni-data-checklist .checklist-group .checklist-box.is--tag{width: 74px;padding: 3px 0!important;margin: 5px 0 0 10px!important;border-radius: 10px!important; border-color: var(--c-placeholderIconColor)!important;}
+.lcdp_axe .jxd-uni-button-group .uni-data-checklist .checklist-group .checklist-box .checklist-content{justify-content: center!important;}
+/*  按钮组组件 -- 禁用样式*/
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd-uni-button-group.is-disabled.jxd-disabled-uni-buttongroup{background-color: var(--c-lineAreaColor);}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd-uni-button-group.is-disabled.jxd-disabled-uni-buttongroup .uni-data-checklist .checklist-group .checklist-box.is--tag{border: 1px var(--c-borderColor) solid;}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd-uni-button-group.is-disabled.jxd-disabled-uni-buttongroup .uni-data-checklist .checklist-group .checklist-box .checklist-content .checklist-text{color: var(--c-placeholderIconColor)!important;}
+/*  图片上传组件 -- 校验错误*/
+.lcdp_axe_main .lcdp_axe.jxd_ins_BaseMobilePage .jxd-uni-button-group.checkBad{border: 1px solid var(--c-dangerColor);}
+
+/*意见回显组件的样式*/
+.lcdp_axe .jxd-uniCommentEcho-item{width: 276px;height: 90px;font-size: 14px;color: #505960;background-color: #FFFFFF;line-height: 30px!important;padding: 5px 0 0 10px;box-sizing: border-box;}
+.lcdp_axe .jxd-uniCommentEcho-item .defaultValue{position: relative;width: 100%;font-size: 14px;color: #C2C7CC;}
+.lcdp_axe .jxd-uniCommentEcho-item .commentData{font-size: 14px;color: #505960;}
+
+/*列表组件的样式*/
+.lcdp_axe .jxd_ins_uniList{width: 375px;height: 667px;background-color: #FFFFFF;}
+.lcdp_axe .jxd_ins_uniList img{width: 375px;height: 667px}
+.lcdp_axe .jxd_ins_uniList .uni-list{background-color: transparent;}
+.lcdp_axe .jxd_ins_uniList .uni-list-item{height: auto;align-items: unset;}
+.lcdp_axe .jxd_ins_uniList .uni-swipe_text--center{box-sizing: border-box;border-bottom: 1px solid #D5D9DC;}
+.lcdp_axe .jxd_ins_uniList .uni-swipe,.lcdp_axe .jxd_ins_uniList .uni-swipe_box{height: inherit;}
+.lcdp_axe .jxd_ins_uniList .flex-center{display: flex;align-items: center;font-size: 14px;}
+.lcdp_axe .jxd_ins_uniList .uni-list-item__container{height: 120px;padding: unset;overflow: unset;border-color: #D5D9DC;border-width: 0 0 1px 0;border-style: solid;}
+.lcdp_axe .jxd_ins_uniList .uni-list--border-bottom,.lcdp_axe .jxd_ins_uniList .uni-list--border-top,.lcdp_axe .jxd_ins_uniList .uni-list--border::after{display: none}
+/*列表组件的禁用样式*/
+.lcdp_axe .jxd_ins_uniList.is-disabled{background-color: var(--c-lineAreaColor);border: unset;color: var(--c-placeholderIconColor)!important;pointer-events:none;}
+
+/*可选择列表组件的样式*/
+.lcdp_axe .jxd_ins_uniCheckedList{width: 375px;height: 667px;background-color: #FFFFFF;}
+.lcdp_axe .jxd_ins_uniCheckedList img{width: 375px;height: 667px; max-width: 100%; max-height: 100%;}
+.lcdp_axe .jxd_ins_uniCheckedList .uni-list{background-color: transparent;}
+.lcdp_axe .jxd_ins_uniCheckedList .uni-list-item{height: 120px;align-items: unset;}
+.lcdp_axe .jxd_ins_uniCheckedList .uni-swipe_text--center{box-sizing: border-box;border-bottom: 1px solid #D5D9DC;}
+.lcdp_axe .jxd_ins_uniCheckedList .uni-swipe,.lcdp_axe .jxd_ins_uniCheckedList .uni-swipe_box{height: inherit;}
+.lcdp_axe .jxd_ins_uniCheckedList .flex-center{display: flex;align-items: center;font-size: 14px;}
+.lcdp_axe .jxd_ins_uniCheckedList .uni-list-item__container{height: inherit;padding: unset;position: unset;box-sizing: border-box;border-bottom: 1px solid #D5D9DC;}
+.lcdp_axe .jxd_ins_uniCheckedList .uni-list--border-bottom,.lcdp_axe .jxd_ins_uniCheckedList .uni-list--border-top,.lcdp_axe .jxd_ins_uniCheckedList .uni-list--border::after{display: none}
+.lcdp_axe .jxd_ins_uniCheckedList .checkIcon{width: fit-content;position: absolute;top: 50px;right: 15px; z-index: 2;}
+.lcdp_axe .jxd_ins_uniCheckedList .circle{font-size: 20px!important;color: #C2C7CC!important;}
+.lcdp_axe .jxd_ins_uniCheckedList .checked{font-size: 20px!important;color: #0D8EFF!important;}
+/*可选择列表组件的禁用样式*/
+.lcdp_axe .jxd_ins_uniCheckedList.is-disabled{background-color: var(--c-lineAreaColor);border: unset;color: var(--c-placeholderIconColor)!important;pointer-events:none}
+
+/*栅格组件的样式*/
+.lcdp_axe .jxd_ins_uniGridContainer{width: 375px;height: 128px;box-sizing: border-box}
+.lcdp_axe .jxd_ins_uniGridContainer{align-items:center;padding:0 0 0 0;border-radius:0;background:transparent;border-top:0px solid;border-top-color:var(--c-borderColor);border-left:0px solid;border-left-color:var(--c-borderColor);border-right:0px solid;border-right-color:var(--c-borderColor);border-bottom:0px solid;border-bottom-color:var(--c-borderColor);width:375px;height:118px;box-shadow:#000000 0 0 8px 0 ;}
+.lcdp_axe .jxd_ins_uniGridContainer {box-shadow: none}
+.lcdp_axe .jxd_ins_uniGridContainer {border: none}
+.lcdp_axe .jxd_ins_uniGridContainer {border-radius: unset}
+.lcdp_axe .jxd_ins_uniGridContainer .jxd-grid-item:not(:nth-last-of-type(1)){border-right-color:transparent;border-right-style: solid;}
+
+/*九宫格组件的样式*/
+.lcdp_axe .jxd_uni_grid.jxd-grid-mobile{width: 375px;height: 375px;box-sizing: border-box;}
+.lcdp_axe .jxd_uni_grid .uni-grid{box-sizing: border-box;}
+.lcdp_axe .jxd_uni_grid .uni-grid-item{height: 125px!important;box-sizing: border-box;background-color: #FFFFFF;}
+.lcdp_axe .jxd_uni_grid .uni-grid-item__box{align-items: center;justify-content: center;}
+.lcdp_axe .jxd_uni_grid .uni-grid-item__box img{width: 55px;}
+.lcdp_axe .jxd_uni_grid .uni-grid-item__box span{display: -webkit-box;-webkit-box-orient: vertical;-webkit-line-clamp: 1;overflow: hidden;word-break: break-all;}
+
+/*水平线组件的样式*/
+.lcdp_axe .jxd_ins_uniHorizontalLine{width: 375px;height: 17px;padding: 0 16px 0 16px;box-sizing: border-box;align-items: center}
+.lcdp_axe .jxd_ins_uniHorizontalLine .horizontal-line-inner-div-solid{width: 100%;height: 1px;background: #d5dbdc}
+.lcdp_axe .jxd_ins_uniHorizontalLine .horizontal-line-inner-div{width: 100%;height: 1px;background: linear-gradient(to right, #d5dbdc 75%, transparent 75%);}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniHorizontalLine.default.jxd-horizontal-line-mobile .horizontal-line-inner-div{background-size: calc(1px * 2 + 10px) 100%}
+
+/*轮播图组件的样式*/
+.lcdp_axe .jxd_uni_swipe{width: 375px;height: 144px;}
+.lcdp_axe .jxd_uni_swipe .my-swipe{height: inherit;box-sizing: border-box;overflow: hidden}
+
+/*垂直线组件的样式*/
+.lcdp_axe .jxd_ins_uniVerticalLine{width: 17px;height: 260px;box-sizing: border-box;justify-content: center}
+.lcdp_axe .jxd_ins_uniVerticalLine .vertical-line-inner-div-solid{height: 100%;width: 1px;background: #d5dbdc}
+.lcdp_axe .jxd_ins_uniVerticalLine .vertical-line-inner-div{height: 100%;width: 1px;background: linear-gradient(#d5dbdc 75%, transparent 75%);}
+.lcdp_axe.jxd_ins_BaseMobilePage .jxd_ins_uniVerticalLine.default.jxd-vertical-line-mobile .vertical-line-inner-div{background-size: 100% calc(1px * 2 + 10px)}
+
+/*引用组件的样式*/
+.lcdp_axe .jxd_ins_uniCustomComponent{width: 200px;height: 200px;overflow: auto;}
+
+/*水平容器组件的样式*/
+.lcdp_axe .jxd_ins_uniHorizontalContainer{width: 375px;height: 130px;background: #E6F7FF;flex-wrap: wrap;align-content: flex-start;}
+
+/*垂直容器组件的样式*/
+.lcdp_axe .jxd_uni_verticalContainer{width: 168px;height: 290px;flex-direction: column;}
+.lcdp_axe .jxd_uni_verticalContainer view{flex: none;}
+/*滚动条样式*/
+.lcdp_axe .jxd_uni_verticalContainer::-webkit-scrollbar {display: block;width: 5px;height: 5px;-webkit-appearance: auto;background: #eee;}
+.lcdp_axe .jxd_uni_verticalContainer::-webkit-scrollbar-thumb{background-color: #ccc;}
+
+/*弹出层组件的样式*/
+.lcdp_axe .jxd-popup-mobile.jxd-popup-uni { top:0;left: 0;right: 0;bottom: 0;width: 100%;height: 100%;transform: unset; }
+.lcdp_axe .jxd-popup-uni .uni-popup__body{width: 100%;height: 100%;background: #FFFFFF;box-sizing: border-box;box-shadow: 0 0 8px 0 rgba(0,0,0,.2);display: flex;justify-content: center;align-items: center;font-size: 14px;color: #505960; position: relative; overflow: auto;}
+.lcdp_axe .jxd-popup-mobile.uni-popup > uni-view { width: 100%;height: 100%;overflow: hidden; }
+.lcdp_axe .jxd-popup-mobile.jxd-popup-uni uni-view[name='content'] { width: 100%;height: 100%; }
+.lcdp_axe .jxd-popup-mobile.jxd-popup-uni uni-view[name='content'] > .uni-popup__wrapper {width:309px;height: 219px;}
+
+/*动态面板组件的样式*/
+.lcdp_axe .jxd-uni-status-item{width: 200px;height: 200px;}
+
+/*tab页组件的样式*/
+.lcdp_axe .jxd-uni-tabs{width: 375px;height: 600px;}
+.lcdp_axe .jxd-uni-tabs .segmented-control{height: unset; overflow-x: auto;background-color: #FFFFFF;}
+.lcdp_axe .jxd-uni-tabs .scroll{background-color: #FFFFFF;}
+.lcdp_axe .jxd-uni-tabs .segmented-control::-webkit-scrollbar{display: none;}
+.lcdp_axe .jxd-uni-tabs .segmented-control__item{height: 44px; flex-shrink: 0; flex-basis: 20%;}
+.lcdp_axe .jxd-uni-tabs .mobile-tab-container{height: 556px;}
+.lcdp_axe .jxd-uni-tabs .segmented-control__text{white-space: nowrap; padding: 0 12px;}
+
+/*区域组件的样式*/
+.lcdp_axe .jxd-uni-container-item{width: 200px;height: 200px;background-color: #FFFFFF;}
+
+/*上下布局组件的样式*/
+.lcdp_axe .jxd-uni-top-bottom {width:375px;height:667px;flex-direction: column;overflow: unset!important;}
+.lcdp_axe .jxd-uni-top-bottom .column1 {height: auto;}
+.lcdp_axe .jxd-uni-top-bottom .column2 {height: 100%;margin-top: 8px;flex: 1;position: relative;}
+
+/*流式表单布局组件的样式*/
+.lcdp_axe .jxd_ins_uni_liquidForm {width: 375px;height: 500px;padding: 12px}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row .liquid-form-col .van-field__value > * {position: relative;width: 100%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row .liquid-form-col .van-field__value > .jxd-mobile-radio-group,
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row .liquid-form-col .van-field__value > .jxd-mobile-checkbox-group{overflow: auto;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row {display: flex}
+.lcdp_axe .jxd_ins_uni_liquidForm .van-field__label {width: 100%;font-size: 14px;min-height: 30px;line-height: 30px;white-space: nowrap;overflow: hidden;text-overflow: ellipsis;padding: 0 10px 0 0}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-col {padding: 12px;}
+.lcdp_axe .jxd_ins_uni_liquidForm .required {color: red;font-size: 18px;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-col-3 {flex: 0 0 auto;width: 25%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-col-4 {flex: 0 0 auto;width: 33.333%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-col-6 {flex: 0 0 auto;width: 50%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-col-8 {flex: 0 0 auto;width: 66.666%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-col-9 {flex: 0 0 auto;width: 75%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-col-12 {flex: 0 0 auto;width: 100%;}
+/*流式表单布局组件的禁用样式*/
+.lcdp_axe .jxd_ins_uni_liquidForm.is-disabled{background-color: var(--c-lineAreaColor);border: unset;color: var(--c-placeholderIconColor)!important;pointer-events:none}
+
+/*流式表单布局组件中的组件高度自适应相关样式*/
+/*单选框组 */
+.lcdp_axe .jxd_ins_uni_liquidForm .jxd_ins_uniRadioGroup{height: auto}
+/*复选框组 */
+.lcdp_axe .jxd_ins_uni_liquidForm .jxd_ins_uniCheckBoxGroup{height: auto}
+
+/*纵向间隔组件的样式*/
+.lcdp_axe .jxd-uni-column-space {width: 375px;height: 400px;box-sizing: border-box;flex-direction: column;justify-content: flex-start;align-items: center;overflow: auto;}
+.lcdp_axe.jxd_ins_BaseMobilePage.jxd_additional .jxd-uni-column-space.jxd-mobile-column-space {display: flex;}
+.lcdp_axe .jxd-uni-column-space .column-space-container-inner,
+.lcdp_axe .jxd-uni-column-space .column-space-container-inner-occupancy {display: flex !important;position: relative;flex-direction: column;box-sizing: border-box;}
+
+/*数据表格组件的样式*/
+.lcdp_axe .jxd-uni-table {width: 375px;height: 667px;background-color: #F2F2F5;}
+.lcdp_axe .jxd-uni-table .top-filter {display: flex;width: 100%;height: 44px;background: #FFFFFF}
+.lcdp_axe .jxd-uni-table .uni-searchbar {padding: 6px 16px 6px 16px;width: 80%;}
+.lcdp_axe .jxd-uni-table .uni-searchbar__box {height: auto;background-color: #EFF1F5!important;justify-content: left;}
+.lcdp_axe .jxd-uni-table .uni-searchbar__text-placeholder {margin-left: unset;color: grey;line-height: 14px;}
+.lcdp_axe .jxd-uni-table .filter-btn {padding: unset;width: 20%;height: 100%;display: flex;align-items: center;justify-content: center;font-size: 14px;color: #0D8EFF;line-height: 14px;}
+.lcdp_axe .jxd-uni-table .filter-btn .operation {width: 14px;height: 14px;}
+.lcdp_axe .jxd-uni-table .uni-list-item__container {padding: unset;overflow: unset;display: block;width: 100%;}
+.lcdp_axe .jxd-uni-table .uni-list-item {background: transparent!important;}
+.lcdp_axe .jxd-uni-table .uni-list--border-bottom {display: none;}
+.lcdp_axe .jxd-uni-table .uni-list {gap: 20px;background: transparent;overflow: auto;height: calc(100% - 54px);padding-top: 10px;}
+.lcdp_axe .jxd-uni-table .uni-card.table-content {padding: unset!important;margin: unset!important;box-shadow: unset!important;border: unset;overflow: unset;}
+.lcdp_axe .jxd-uni-table .uni-card__content {padding: unset!important;border-radius: 8px;box-shadow: unset;}
+.lcdp_axe .jxd-uni-table .uni-swipe {overflow-x: clip!important;overflow: unset;}
+.lcdp_axe .jxd-uni-table .uni-swipe_box {padding: 0 5px;}
+.lcdp_axe .jxd-uni-table .title {padding: 5px;display: flex;justify-content: space-between;}
+.lcdp_axe .jxd-uni-table .title-text {line-height: 16px;font-size: 16px;font-weight: bolder;width: 100%;}
+.lcdp_axe .jxd-uni-table .jxd-shear {clear: both;white-space: nowrap;overflow: hidden;text-overflow: ellipsis;}
+.lcdp_axe .jxd-uni-table .divider {margin: 0 8px;border-bottom: 1px solid #D5D9DC;}
+.lcdp_axe .jxd-uni-table .table-card {padding: 12px;}
+.lcdp_axe .jxd-uni-table .table-card-two {display: flex;flex-wrap: wrap;}
+.lcdp_axe .jxd-uni-table .table-card-item {display: flex;font-size: 14px;margin-top: 10px;padding: 0 10px;}
+.lcdp_axe .jxd-uni-table .table-card-item-two {width: 50%;flex-shrink: 0;}
+.lcdp_axe .jxd-uni-table .table-card-item-label {width: 60px;flex-shrink: 0;overflow: hidden;text-overflow: ellipsis;white-space: nowrap;}
+.lcdp_axe .jxd-uni-table .table-card-item-content {overflow: hidden;text-overflow: ellipsis;white-space: nowrap;}
+.lcdp_axe .jxd-uni-table .flex-center {display: flex;align-items: center;}
+/*数据表格组件的禁用样式*/
+.lcdp_axe .jxd-uni-table.is-disabled{background-color: var(--c-lineAreaColor);border: unset;color: var(--c-placeholderIconColor)!important;}
+/* #ifndef APP*/
+.lcdp_axe .jxd-uni-table .uni-list {display: flex;}
+/* #endif */
+/* #ifdef APP*/
+.lcdp_axe .jxd-uni-table .uni-list {display: grid;}
+/* #endif */
+/*横向进度条组件的样式*/
+.lcdp_axe .jxd-progress-uni{width: 375px;height: 44px; padding: 20px 20px 0 20px; background: var(--c-invertColor);}
+.lcdp_axe .jxd-progress-uni progress{width: 100%;}
+
+/*分组组件的默认样式*/
+.lcdp_axe .jxd-uni-grouping-item{width: 375px;height: unset!important;}
+.lcdp_axe .jxd-uni-grouping-item .uni-collapse{background-color: #FFFFFF;}
+.lcdp_axe .jxd-uni-grouping-item .uni-collapse-item__wrap-content.open.uni-collapse-item--border{height: 254px;}
+.lcdp_axe .jxd-uni-grouping-item .uni-collapse-item__title.uni-collapse-item-border{border-bottom: unset;}
+.lcdp_axe .jxd-uni-grouping-item .uni-collapse-item__title-box{font-weight:unset;background-color: unset;}
+.lcdp_axe .jxd-uni-grouping-item .uni-collapse-item__wrap{background-color: unset;}
+/*图片组件的样式*/
+.lcdp_axe .jxd_ins_uniImage{width: 46px;height: 46px;box-sizing: border-box;}
+.lcdp_axe .jxd_ins_uniImage uni-image{width: inherit;height: inherit;display: unset;}
+
+/*超链接组件的样式*/
+.lcdp_axe .jxd-uniA-item{width: 30px;height: 30px;background-color: #FFFFFF;text-align: center;font-size: 14px!important;line-height: 32px}
+.lcdp_axe .jxd-uniA-item .uni-link{color: #0D8EFF!important;}
+
+/*开关组件的样式*/
+.lcdp_axe .jxd_ins_uniSwitch{width: 62px;height: 32px;}
+.lcdp_axe .jxd_ins_uniSwitch .uni-switch-input{margin: unset;}
+.lcdp_axe .jxd_ins_uniSwitch .uni-switch-wrapper{overflow: auto;border-radius: 999px;}
+
+/*下拉菜单组件的样式*/
+.lcdp_axe .jxd-uni-drop-down.uni-stat__select{width: 187px;height: 48px;}
+.lcdp_axe .jxd-uni-drop-down .uni-select{padding: unset;border: none;border-radius: unset;height: inherit;}
+.lcdp_axe .jxd-uni-drop-down .uni-stat-box ,.lcdp_axe .jxd-uni-drop-down .uni-select__input-box{height: inherit;}
+.lcdp_axe .jxd-uni-drop-down .uni-select__input-text,.lcdp_axe .jxd-uni-drop-down .uni-select__selector-item{font-size: 14px;color: #505960;}
+
+/*星级组件的样式*/
+.lcdp_axe .jxd-rate-uni{width: 144px;height: 22px;overflow: auto;align-items: center;justify-content: center;}
+/*星级组件的禁用样式*/
+.lcdp_axe .jxd-rate-uni.uni-rate--disabled.default.uni-rate.uni-rate--disabled{background-color: var(--c-lineAreaColor);border: unset}
+
+/*通知栏组件的样式*/
+.lcdp_axe .jxd-notice-bar-uni{width: 375px;height: 34px;}
+.lcdp_axe .jxd-notice-bar-uni .uni-noticebar{padding: unset;height: 100%;margin: unset;}
+.lcdp_axe .jxd-notice-bar-uni .uni-noticebar__content-text{font-size: 14px!important;color: #505960!important;}
+.lcdp_axe .jxd-notice-bar-uni .uni-icons{font-size: 16px!important;color: #505960!important;}
+
+/*图标组件的样式*/
+.lcdp_axe .jxd-icon-uni{width: 50px;height: 50px;align-items: center}
+.lcdp_axe .jxd-icon-uni uni-icons, .lcdp_axe .jxd-icon-uni i{text-align: center;}
+.lcdp_axe .jxd-icon-uni .uni-icons, .lcdp_axe .jxd-icon-uni i{color: #C2C7CC!important;}
+
+/*折叠面板组件的样式*/
+.lcdp_axe .jxd-uni-collapse{width: 375px;height: 251px;background: #FFFFFF;box-sizing: border-box;}
+.lcdp_axe .jxd-uni-collapse .uni-collapse{background: transparent;}
+.lcdp_axe .jxd-uni-collapse .uni-collapse-item__title-text{font-size: 14px;font-weight: bold;color: #505960}
+.lcdp_axe .jxd-uni-collapse .uni-collapse-item__wrap-content{font-size: 14px;color: #66717A;padding: 12px 16px;}
+.lcdp_axe .jxd-uni-collapse .uni-icons{font-size: 16px!important;color: #66717A!important;line-height: 24px}
+.lcdp_axe .jxd-uni-collapse .uni-collapse-item__title{height: 68px;padding: 10px 30px 10px 30px;}
+.lcdp_axe .jxd-uni-collapse .uni-collapse-item__title.is-open{background-color: #F2F3F5;}
+.lcdp_axe .jxd-uni-collapse .uni-collapse-item__wrap{height: 40px;padding: 0 30px 0 30px;background: transparent;}
+.lcdp_axe .jxd-uni-collapse .uni-collapse-item__title-box{background: transparent;}
+
+/*横向步骤条组件的样式*/
+.lcdp_axe .jxd-steps-horizontal-uni{width: 375px;height: 70px;display: flex!important;align-items: center}
+.lcdp_axe .jxd-steps-horizontal-uni .uni-icons{font-size: 12px!important;}
+
+/*柱状图组件的样式*/
+.lcdp_axe .jxd-uni-bar-item{width: 375px; height: 250px}
+.lcdp_axe .jxd-uni-bar-item div{border: 1px solid #D5D9DC!important;}
+.lcdp_axe .jxd-uni-bar-item div,
+.lcdp_axe .jxd-uni-bar-item div canvas{width: 100%; height: 100%}
+
+/*饼图组件的样式*/
+.lcdp_axe .jxd_uni_ins_elPie{width: 375px; height: 325px}
+.lcdp_axe .jxd_uni_ins_elPie div{border: 1px solid #D5D9DC!important;}
+.lcdp_axe .jxd_uni_ins_elPie div,
+.lcdp_axe .jxd_uni_ins_elPie div canvas{width: 100%; height: 100%}
+
+/*玫瑰图组件的样式*/
+.lcdp_axe .jxd_uni_ins_elRose{width: 375px; height: 325px}
+.lcdp_axe .jxd_uni_ins_elRose div{border: 1px solid #D5D9DC!important;}
+.lcdp_axe .jxd_uni_ins_elRose div,
+.lcdp_axe .jxd_uni_ins_elRose div canvas{width: 100%; height: 100%}
+
+/*折线图组件的样式*/
+.lcdp_axe .jxd-uni-line-item{width: 375px; height: 250px}
+.lcdp_axe .jxd-uni-line-item div{border: 1px solid #D5D9DC!important;}
+.lcdp_axe .jxd-uni-line-item div,
+.lcdp_axe .jxd-uni-line-item div canvas{width: 100%; height: 100%}
+
+/*折线柱图组件的样式*/
+.lcdp_axe .jxd-uni-linebar-item{width: 375px; height: 250px}
+.lcdp_axe .jxd-uni-linebar-item div{border: 1px solid #D5D9DC!important;}
+.lcdp_axe .jxd-uni-linebar-item div,
+.lcdp_axe .jxd-uni-linebar-item div canvas{width: 100%; height: 100%}
+
+/*面积图组件的样式*/
+.lcdp_axe .jxd-uni-area-item{width: 375px; height: 250px}
+.lcdp_axe .jxd-uni-area-item div{border: 1px solid #D5D9DC!important;}
+.lcdp_axe .jxd-uni-area-item div,
+.lcdp_axe .jxd-uni-area-item div canvas{width: 100%; height: 100%}
+
+/*仪表盘组件的样式*/
+.lcdp_axe .jxd_uni_ins_elGauge{width: 375px; height: 325px}
+.lcdp_axe .jxd_uni_ins_elGauge div{border: 1px solid #D5D9DC!important;}
+.lcdp_axe .jxd_uni_ins_elGauge div,
+.lcdp_axe .jxd_uni_ins_elGauge div canvas{width: 100%; height: 100%}
+
+/*漏斗图组件的样式*/
+.lcdp_axe .jxd-uni-funnel-item{width: 375px; height: 250px}
+.lcdp_axe .jxd-uni-funnel-item div{border: 1px solid #D5D9DC!important;}
+.lcdp_axe .jxd-uni-funnel-item div,
+.lcdp_axe .jxd-uni-funnel-item div canvas{width: 100%; height: 100%}
+
+/*人员选择组件的样式*/
+.lcdp_axe .jxd-uni-personChoose{width: 276px;height: 34px;overflow: auto;font-size: 0;}
+.lcdp_axe .jxd-uni-personChoose .label-group_label{height: auto;background: #f3f3f3;border-radius: 18px;display: flex;align-items: center;padding: 3px 5px 3px 5px;margin: 3px 16px 0px 0;}
+.lcdp_axe .jxd-uni-personChoose .label-group_outside_div{display: inline-block;}
+.lcdp_axe .jxd-uni-personChoose .label-group_text{overflow: hidden;white-space: nowrap;text-overflow: ellipsis;display: -webkit-box;-webkit-box-orient: vertical;-webkit-line-clamp: 1;word-break: break-all;color: #262626;vertical-align: middle;font-size: 14px;line-height: 14px;font-weight: normal;font-style: normal;text-decoration: none;letter-spacing: 0px;}
+.lcdp_axe .jxd-uni-personChoose .item-div {padding: 0 16px 0 16px;}
+.lcdp_axe .jxd-uni-personChoose .item-div .uni-input-placeholder{color:var(--c-placeholderIconColor);font-size: 14px;padding: 0 16px 0 16px;}
+.lcdp_axe .jxd-uni-personChoose .item-div{height: 100%;}
+.lcdp_axe .jxd-uni-personChoose.is-disabled.jxd-disabled-uni-input{background-color: var(--c-lineAreaColor);border: unset}
+.lcdp_axe .jxd-uni-personChoose .surname{width: 20px;height: 20px;background: var(--c-themeColor,#0d8eff);font-size: 12px;color: #fff;text-align: center;line-height: 20px;border-radius: 20px;margin-right: 5px;}
+.lcdp_axe .jxd-uni-personChoose .name{display: flex;align-items: center;}
+.lcdp_axe .jxd-uni-personChoose .delete{width: 14px;height: 14px;margin-left: 5px;background: #d5d9dc;border-radius: 14px;display: flex;justify-content: center;align-items: center;}
+.lcdp_axe .jxd-uni-personChoose .item-div .uni-input-wrapper {pointer-events: none;}
+
+/*部门选择组件的样式*/
+.lcdp_axe .jxd-uni-deptChoose{width: 276px;height: 34px;overflow: auto;font-size: 0;}
+.lcdp_axe .jxd-uni-deptChoose .label-group_label{height: auto;background: #f3f3f3;border-radius: 18px;display: flex;align-items: center;padding: 3px 5px 3px 5px;margin: 3px 16px 0px 0;}
+.lcdp_axe .jxd-uni-deptChoose .label-group_outside_div{display: inline-block;}
+.lcdp_axe .jxd-uni-deptChoose .label-group_text{overflow: hidden;white-space: nowrap; text-overflow: ellipsis;display: -webkit-box;-webkit-box-orient: vertical;-webkit-line-clamp: 1;word-break: break-all;color: #262626;vertical-align: middle;font-size: 14px;line-height: 14px;font-weight: normal;font-style: normal;text-decoration: none;letter-spacing: 0px;}
+.lcdp_axe .jxd-uni-deptChoose .item-div {padding: 0 16px 0 16px;}
+.lcdp_axe .jxd-uni-deptChoose .item-div .uni-input-placeholder{color:var(--c-placeholderIconColor);font-size: 14px;padding: 0 16px 0 16px;}
+.lcdp_axe .jxd-uni-deptChoose .item-div{height: 100%;}
+.lcdp_axe .jxd-uni-deptChoose.is-disabled.jxd-disabled-uni-input{background-color: var(--c-lineAreaColor);border: unset}
+.lcdp_axe .jxd-uni-deptChoose .image {width: 20px;height: 20px;margin-right: 5px;border-radius: 20px;}
+.lcdp_axe .jxd-uni-deptChoose .name{display: flex;align-items: center;}
+.lcdp_axe .jxd-uni-deptChoose .delete{width: 14px;height: 14px;margin-left: 5px;background: #d5d9dc;border-radius: 14px;display: flex;justify-content: center;align-items: center;}
+.lcdp_axe .jxd-uni-deptChoose .item-div .uni-input-wrapper {pointer-events: none;}
+
+/*环形组件的样式*/
+.lcdp_axe .jxd_uni_ins_elDoughnutEcharts{width: 375px; height: 325px}
+.lcdp_axe .jxd_uni_ins_elDoughnutEcharts div{border: 1px solid #D5D9DC!important;}
+.lcdp_axe .jxd_uni_ins_elDoughnutEcharts div,
+.lcdp_axe .jxd_uni_ins_elDoughnutEcharts div canvas{width: 100%; height: 100%}
+
+/*条形组件的样式*/
+.lcdp_axe .jxd-uni-stripShape-item{width: 375px; height: 325px}
+.lcdp_axe .jxd-uni-stripShape-item div{border: 1px solid #D5D9DC!important;}
+.lcdp_axe .jxd-uni-stripShape-item div,
+.lcdp_axe .jxd-uni-stripShape-item div canvas{width: 100%; height: 100%}
+
+/*图文展示组件的样式*/
+.lcdp_axe .jxd_ins_uniImgTextDisplay{width: 375px; height: 400px}
+
+/*雷达图组件的样式*/
+.lcdp_axe .jxd-uni-radar-item{width: 375px; height: 300px}
+.lcdp_axe .jxd-uni-radar-item div{border: 1px solid #D5D9DC!important;}
+.lcdp_axe .jxd-uni-radar-item div,
+.lcdp_axe .jxd-uni-radar-item div canvas{width: 100%; height: 100%}
+
+/*支付宝和微信小程序单独设置样式*/
+/* #ifdef MP-ALIPAY || MP-WEIXIN*/
+.lcdp_axe .jxd_ins_uniInput .uni-easyinput__placeholder-class{text-align: left!important;}
+.lcdp_axe .jxd_ins_uniStepper .uni-numbox input{width: 48px!important;min-height: 100%!important;height: auto!important;background: #FFFFFF!important;padding: 0 8px 0 8px;box-sizing: border-box;display: inline-block}
+.lcdp_axe .jxd_ins_uniRadioGroup label{height: 30px;font-size: 14px;color: #505960}
+.lcdp_axe .jxd_ins_uniCheckBoxGroup label{height: 30px;font-size: 14px;color: #505960}
+.lcdp_axe .jxd_ins_uniList .item{width: 100%;}
+.lcdp_axe .jxd_ins_uniCheckedList .item{width: 100%;}
+.lcdp_axe .jxd_ins_uniCheckedList .uniui-checkbox-filled{font-size: 20px!important;color: #0D8EFF!important;}
+.lcdp_axe .jxd_ins_uniCheckedList .uniui-circle{font-size: 20px!important;color: #C2C7CC!important;}
+.lcdp_axe .jxd_uni_grid .uni-grid-item__box image{width: 50%;height: 50%;}
+.lcdp_axe .jxd_uni_grid .uni-grid-item__box text{display: -webkit-box;-webkit-line-clamp: 1;overflow: hidden;word-break: break-all;
+/* autoprefixer: ignore next */
+-webkit-box-orient: vertical;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row .liquid-form-col .van-field__value .jxd_ins_uniInput {position: relative;width: 100%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row .liquid-form-col .van-field__value .jxd_ins_uniTextarea {position: relative;width: 100%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row .liquid-form-col .van-field__value .jxd_ins_uniButton {position: relative;width: 100%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row .liquid-form-col .van-field__value .jxd_ins_uniStepper {position: relative;width: 100%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row .liquid-form-col .van-field__value .jxd_ins_uniFinancialCounter {position: relative;width: 100%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row .liquid-form-col .van-field__value .jxd_uni_dateTimePicker {position: relative;width: 100%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row .liquid-form-col .van-field__value .jxd_ins_uniSelect {position: relative;width: 100%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row .liquid-form-col .van-field__value .jxd-uni-personChoose {position: relative;width: 100%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row .liquid-form-col .van-field__value .jxd-uni-deptChoose {position: relative;width: 100%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row .liquid-form-col .van-field__value .jxd_ins_uniCascader {position: relative;width: 100%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row .liquid-form-col .van-field__value .jxd_ins_uniRadioGroup {position: relative;width: 100%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row .liquid-form-col .van-field__value .jxd_ins_uniCheckBoxGroup {position: relative;width: 100%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row .liquid-form-col .van-field__value .jxd-mobile-img-upload.jxd_uni_img_upload {position: relative;width: 100%;}
+.lcdp_axe .jxd_ins_uni_liquidForm .liquid-form-row .liquid-form-col .van-field__value .jxd-dataselect-uni {position: relative;width: 100%;}
+.lcdp_axe progress{width: 375px;box-sizing: border-box;display: flex!important;}
+.lcdp_axe .jxd_ins_uniImage uni-mobile-image,
+.lcdp_axe .jxd_ins_uniImage image{width: inherit;height: inherit;}
+.lcdp_axe .jxd-notice-bar-uni uni-notice-bar{width: inherit;}
+.lcdp_axe .jxd-dataselect-uni .uni-easyinput__content-input{background: transparent;font-size: 14px;color: #505960}
+.lcdp_axe .jxd-dataselect-uni .uni-easyinput__placeholder-class{text-align: left!important;}
+.lcdp_axe .jxd_ins_uniStepper .uni-numbox input::-webkit-outer-spin-button,
+.lcdp_axe .jxd_ins_uniStepper .uni-numbox input::-webkit-inner-spin-button {-webkit-appearance: none !important;}
+.lcdp_axe .jxd_ins_uniStepper .uni-numbox input[type='number'] {-moz-appearance: textfield;}
+.lcdp_axe .jxd-uni-table .uni-card {padding: unset!important;margin: unset!important;}
+.lcdp_axe .jxd-uni-table .search-container uni-icons {position: absolute;top: -1px;left: 25px;}
+/*#endif*/
+
+/*微信小程序单独设置样式*/
+/* #ifdef MP-WEIXIN*/
+.lcdp_axe .jxd_uni_dateTimePicker uni-mobile-datetime{height: inherit;width: inherit}
+.lcdp_axe .jxd-uni-button-group uni-mobile-checkbox{width: 100%;}
+.lcdp_axe .jxd_ins_uniList uni-swipe-action-item{height: 100%}
+.lcdp_axe .jxd_ins_uniCheckedList uni-swipe-action-item{height: 100%}
+.lcdp_axe .jxd_uni_grid uni-grid,
+.lcdp_axe .jxd_uni_grid .uni-grid-wrap{width: 100%;height: 100%}
+.lcdp_axe .jxd-popup-uni{transform: unset!important;}
+.lcdp_axe .jxd-steps-horizontal-mobile uni-steps{width: 100%;}
+button{margin: unset}
+.lcdp_axe .jxd-uni-table uni-search-bar {width: 80%;}
+.lcdp_axe .jxd-uni-table .uni-searchbar {width: unset;}
+.lcdp_axe .jxd-uni-personChoose .item-div {font-size: 14px;}
+.lcdp_axe .jxd-uni-deptChoose .item-div {font-size: 14px;}
+/*#endif*/
+
+/*钉钉小程序单独设置样式*/
+/* #ifdef MP-ALIPAY*/
+.lcdp_axe .jxd_ins_uniRadioGroup .a-label{width: unset;height: unset;font-size: unset;color: unset;}
+.lcdp_axe .jxd_ins_uniCheckBoxGroup .a-label{width: unset;height: unset;font-size: unset;color: unset;}
+.lcdp_axe .a-textarea{width: 100%;padding: 0px;background: transparent;}
+.lcdp_axe .jxd-uniA-item .uni-link{white-space: nowrap;}
+.lcdp_axe .jxd_ins_uni_liquidForm .van-field__label .title {overflow: hidden;text-overflow: ellipsis;}
+.lcdp_axe .jxd_ins_uni_liquidForm .van-field__label {padding: unset;}
+.lcdp_axe .jxd-uni-personChoose .item-div {background: none;}
+.lcdp_axe .jxd-uni-deptChoose .item-div {background: none;}
+/*#endif*/

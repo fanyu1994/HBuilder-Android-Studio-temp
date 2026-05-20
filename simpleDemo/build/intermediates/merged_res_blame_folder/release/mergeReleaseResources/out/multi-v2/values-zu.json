@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.fanyutest.simpleDemo-mergeReleaseResources-48:/values-zu/values-zu.xml",
+            "outputFile": "dev.gtx.hdec.com.simpleDemo-mergeReleaseResources-48:/values-zu/values-zu.xml",
             "map": [
                 {
                     "source": "/Users/fanyu/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/res/values-zu/values-zu.xml",

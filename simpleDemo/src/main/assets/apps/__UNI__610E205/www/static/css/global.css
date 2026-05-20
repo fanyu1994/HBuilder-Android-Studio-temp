@@ -1,0 +1,135 @@
+/** 解决移动端浏览器弹性滚动 */
+html, body {
+    overscroll-behavior: none; 
+    -webkit-overflow-scrolling: auto;
+}
+
+/* 横向纵向占满 */
+.fill {width: 100%; height: 100%;}
+
+.is-shear{white-space: nowrap; word-break: break-all; overflow: hidden; text-overflow: ellipsis;}
+
+/*列表内含有时间选择时，外部的时间选择完全隐藏*/
+.list-outer-size-datetime{width: 0; height: 0; z-index: -1;}
+.list-outer-size-datetime .uni-date-x{display: none!important;}
+/*时间选择禁用时会有透明度设置，默认给取消*/
+.fill .uni-date-editor--x__disabled{ opacity: 1!important; }
+
+/* 弹性布局 - 垂直居中 、左右居中*/
+.flex-col-center{display: flex; flex-flow: row wrap; align-content: center; align-items: center; justify-content: center;}
+/* 弹性布局 - 垂直居中、左对齐 */
+.flex-col-left-center{display: flex; flex-flow: row wrap; align-items: center; align-content: center; justify-content: flex-start;}
+/* 弹性布局 - 垂直居中、右对齐 */
+.flex-col-right-center{display: flex; flex-flow: row wrap; align-items: center; align-content: center; justify-content: flex-end;}
+/*弹性盒子模型*/
+.flex{display: -webkit-flex; /* Safari */ display: -ms-flexbox;display: -webkit-flex; display: flex}
+.flex-row{display: -webkit-flex; /* Safari */flex-direction: row}/*主轴方向-从左到右*/
+.flex-col{display: -webkit-flex; /* Safari */flex-direction: column}/*主轴方向-从上到下*/
+.flex-start{justify-content:flex-start}/*居于主轴开始位置*/
+.flex-end{justify-content: flex-end}/*居于主轴结束位置*/
+.flex-baseline{align-items: baseline}/*项目的第一行文字的基线对齐*/
+.flex-wrap{flex-wrap:wrap}/*允许换行*/
+.flex-up-down{align-items: center} /*上下居中*/
+.flex-left-right{justify-content: center}/*左右居中*/
+.flex-center{align-items: center;justify-content: center}/*居中显示*/
+.flex-1{flex: 1}
+
+/* 行元素垂直居中 */
+.inline-middle{display: inline-block; vertical-align: middle;}
+
+/*块状元素采用border-box*/
+div,view,input,button,label,span{box-sizing: border-box;}
+
+/* 一键灰屏 */
+.grey-screen {
+  filter: grayscale(100%);
+  -webkit-filter: grayscale(100%);
+  -moz-filter: grayscale(100%);
+  -ms-filter: grayscale(100%);
+  -o-filter: grayscale(100%);
+}
+
+/* 主题的颜色变量 */
+page, html{
+  --theme-mainText-color: #505960;
+  --theme-subText-color: #66717A;
+  --c-themeColor: #0D8EFF;
+  --c-mouseEnterColor: #36A8FF;
+  --c-keyDownColor: #006CD9;
+  --c-themeBorder: #87D3FF;
+  --c-lightColor: #E6F7FF;
+  --c-borderColor: #D5D9DC;
+  --c-gridColor: #F7FBFF;
+  --c-dialogTitleBg: #F9FAFA;
+  --c-iconColor: #C2C7CC;
+  --c-interlacedBg: #F7FBFF;
+  --c-lineAreaColor: #F1F2F3;
+  --c-whiteColor: #FFFFFF;
+  --c-titleColor: #2E3338;
+  --c-mainTxtColor: #505960;
+  --c-subTxtColor: #66717A;
+  --c-placeholderIconColor: #C2C7CC;
+  --c-normalTxtColor: #98A1A9;
+  --c-warningColor: #FF9F0D;
+  --c-hoverWarning: #FFB536;
+  --c-keyDownWarning: #D97B00;
+  --c-lightWarning: #FFF9E6;
+  --c-successColor: #0FC442;
+  --c-hoverSuccess: #32D15A;
+  --c-keyDownSuccess: #059E35;
+  --c-lightSuccess: #E6FFE8;
+  --c-checkBadColor: #FF3B48;
+  --c-hoverCheckBad: #FF6369;
+  --c-keyDownCheckBad: #D92739;
+  --c-lightCheckBad: #FFF1F0;
+  --c-linkColor: #0D8EFF;
+  --c-hoverLink: #36A8FF;
+  --c-keyDownLink: #006CD9;
+  --c-lightLink: #E6F7FF;
+  --c-chartItemColor1: #F7C739;
+  --c-chartItemColor2: #EB7E65;
+  --c-chartItemColor3: #73DEB3;
+  --c-chartItemColor4: #7585A2;
+  --c-chartItemColor5: #67D17A;
+  --c-chartItemColor6: #83D0EF;
+  --c-chartItemColor7: #B3CCFF;
+  --c-chartItemColor8: #73A0FA;
+  --c-chartItemColor9: #EF9A00;
+  --c-chartItemColor10: #29B6F6;
+  --c-disabledColor: #87D3FF;
+  --c-defaultBg: #E6F7FF;
+  --c-cardBg: #FFFFFF;
+  --c-invertColor: #FFFFFF;
+  --c-subFontColor: #CED3D9;
+  --c-pageBg: linear-gradient(180deg, rgba(227, 240, 236, 1) 0%, rgba(230, 247, 255, 0) 0%, rgba(244, 245, 247, 1) 99%);
+  --c-subColorOneKeyDown: #BA6125;
+  --c-subColorOneHover: #F19559;
+  --c-subColorOne: #ED7B2F;
+  --c-subColorOneBg: #FCEBE0;
+  --c-subColorTwoHover: #33C8C5;
+  --c-subColorTwo: #00BBB7;
+  --c-subColorTwoKeyDown: #008784;
+  --c-subColorTwoBg: #D9F5F4;
+  --c-subColorThreeKeyDown: #BA7D21;
+  --c-subColorThree: #BA7D21;
+  --c-subColorThreeHover: #F1B355;
+  --c-subColorThreeBg: #FCF1DF;
+  --c-subColorFourKeyDown: #003FA6;
+  --c-subColorFour: #0052D9;
+  --c-subColorFourHover: #3375E1;
+  --c-subColorFourBg: #D9E5F9;
+  --c-hoverDangerColor: #C15555;
+  --c-keyDownDangerColor: #7D1E1E;
+  --c-dangerColor: #B12B2B;
+  --c-lightDangerColor: #F3DFDF;
+  --s-default1: 0 0 8px 0 #000000;
+  --s-default2: 0 0 8px 0 #000000;
+  --p-rowSpace16: 16px;
+  --p-rowSpace8: 8px;
+  --p-rowSpace24: 24px;
+  --p-rowSpace32: 32px;
+  --p-colSpace16: 16px;
+  --p-colSpace24: 24px;
+  --p-colSpace8: 8px;
+  --p-colSpace32: 32px;
+}

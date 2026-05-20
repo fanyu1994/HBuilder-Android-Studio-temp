@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.fanyutest.simpleDemo-mergeReleaseResources-48:/values-fr-rCA/values-fr-rCA.xml",
+            "outputFile": "dev.gtx.hdec.com.simpleDemo-mergeReleaseResources-48:/values-fr-rCA/values-fr-rCA.xml",
             "map": [
                 {
                     "source": "/Users/fanyu/.gradle/caches/9.3.1/transforms/e69014f3239f854c09fa30c74d5fed67/transformed/appcompat-1.6.1/res/values-fr-rCA/values-fr-rCA.xml",

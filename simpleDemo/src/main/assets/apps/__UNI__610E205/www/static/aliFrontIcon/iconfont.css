@@ -1,0 +1,21 @@
+@font-face {
+  font-family: "hussar-uni"; /* Project id 4246947 */
+  src: url('/static/aliFrontIcon/iconfont.ttf') format('truetype');
+}
+
+.hussar-uni {
+  font-family: "hussar-uni" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-lingdaimamenhutubiao_4qita-tongguo:before {
+  content: "\e659";
+}
+
+.icon-dengdai:before {
+  content: "\e6b5";
+}
+

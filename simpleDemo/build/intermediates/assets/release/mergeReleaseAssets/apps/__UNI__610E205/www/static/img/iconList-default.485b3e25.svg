@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="560" height="560" viewBox="0 0 560 560">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-5 {
+        fill: #54a1fa;
+        font-size: 27px;
+        font-family: MicrosoftYaHei, Microsoft YaHei;
+        letter-spacing: 0.04em;
+      }
+
+      .cls-6 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-7 {
+        fill: #fff;
+      }
+
+      .cls-8 {
+        fill: #bfddff;
+      }
+
+      .cls-9 {
+        fill: url(#linear-gradient-10);
+      }
+
+      .cls-10 {
+        fill: url(#linear-gradient-12);
+      }
+
+      .cls-11 {
+        fill: url(#linear-gradient-13);
+      }
+
+      .cls-12 {
+        fill: url(#linear-gradient-14);
+      }
+
+      .cls-13 {
+        fill: url(#linear-gradient-16);
+      }
+
+      .cls-14 {
+        fill: url(#linear-gradient-17);
+      }
+
+      .cls-15 {
+        fill: url(#linear-gradient-18);
+      }
+
+      .cls-16 {
+        fill: url(#linear-gradient-19);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="0.679" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#e0f2fd"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" y1="0.12" x2="0.331" y2="1.092" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" y1="0.087" y2="0.95" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-4" x1="0.5" y1="1" x2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#bfddff"/>
+      <stop offset="0.005" stop-color="#77b4fa"/>
+      <stop offset="1" stop-color="#e3f0ff"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-10" x1="0.5" y1="1" x2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#e3f0ff"/>
+      <stop offset="0.995" stop-color="#84b8f5"/>
+      <stop offset="1" stop-color="#84b8f5"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-12" x1="0.5" y1="1" x2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#bfddff"/>
+      <stop offset="0.005" stop-color="#bfddff"/>
+      <stop offset="1" stop-color="#e3f0ff"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-13" x1="0.5" y1="1" x2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#e3f0ff"/>
+      <stop offset="0.995" stop-color="#bfddff"/>
+      <stop offset="1" stop-color="#bfddff"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-14" x1="0.511" x2="0.489" xlink:href="#linear-gradient-10"/>
+    <linearGradient id="linear-gradient-16" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#69adfc"/>
+      <stop offset="1" stop-color="#509aef"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-17" x1="0.5" y1="1" x2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#bfddff"/>
+      <stop offset="0.005" stop-color="#8bbffc"/>
+      <stop offset="1" stop-color="#e3f0ff"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-18" x1="0.5" y1="1" x2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#bfddff"/>
+      <stop offset="0.005" stop-color="#8bbffa"/>
+      <stop offset="1" stop-color="#e3f0ff"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-19" x1="0.5" y1="1" x2="0.594" y2="0.181" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#bfddff"/>
+      <stop offset="0" stop-color="#77b4fa"/>
+      <stop offset="1" stop-color="#e3f0ff"/>
+    </linearGradient>
+  </defs>
+  <g id="组_11" data-name="组 11" transform="translate(715 1069)">
+    <rect id="矩形_4" data-name="矩形 4" class="cls-1" width="560" height="560" transform="translate(-715 -1069)"/>
+    <g id="组_10" data-name="组 10" transform="translate(-789 -1338.433)">
+      <g id="组_1" data-name="组 1" transform="translate(80 284.612)">
+        <ellipse id="椭圆_1_拷贝" data-name="椭圆 1 拷贝" class="cls-2" cx="275" cy="97.972" rx="275" ry="97.972" transform="translate(0 336.265)"/>
+        <path id="圆角矩形_1_拷贝_2" data-name="圆角矩形 1 拷贝 2" class="cls-3" d="M18.559,48.372q-.229,0-.454-.016a18.753,18.753,0,0,1,.775-37.494,19.015,19.015,0,0,1,4.963.655A20.415,20.415,0,0,1,62.309,16.8h.145a16.416,16.416,0,0,1,22.006,15.3A16.291,16.291,0,0,1,73.582,47.428a6.8,6.8,0,0,1-3.436.943Z" transform="translate(71.672 34.666)"/>
+        <path id="圆角矩形_1_拷贝_2-2" data-name="圆角矩形 1 拷贝 2" class="cls-4" d="M68.727,51.005a16.136,16.136,0,0,1-2.314.166h-41.6a16.126,16.126,0,0,1-2.418-.182,19.841,19.841,0,1,1,2.523-38.8,21.247,21.247,0,0,1,40.175,5.549h.156A16.974,16.974,0,0,1,71.113,16.7a17.236,17.236,0,1,1-2.386,34.306Z" transform="translate(377.972)"/>
+        <text id="暂无列表数据" class="cls-5" transform="translate(188.229 505.224)"><tspan x="0" y="0">暂无列表数据</tspan></text>
+      </g>
+      <g id="组_2" data-name="组 2" transform="translate(202.91 395.456)">
+        <g id="热气球" transform="translate(243.277 18.551)">
+          <path id="形状_1" data-name="形状 1" class="cls-6" d="M523.1,398c25.353,0,32.149,11.42,29.5,24.581s-22.942,33.594-22.942,33.594H515.73S499.89,441.64,493.607,424.22,497.751,398,523.1,398Z" transform="translate(-491.823 -397.843)"/>
+          <path id="形状_2" data-name="形状 2" class="cls-7" d="M529,397.965s11.129,2.326,9.832,26.22S533.1,456.14,533.1,456.14h3.277s14.528-15.641,13.11-40.968C548.353,394.965,529,397.965,529,397.965Z" transform="translate(-498.538 -397.808)"/>
+          <path id="形状_2_拷贝" data-name="形状 2 拷贝" class="cls-7" d="M526.485,398.152s-11.074,2.319-9.784,26.151,5.707,31.871,5.707,31.871h-3.261s-14.456-15.6-13.045-40.86C507.229,395.16,526.485,398.152,526.485,398.152Z" transform="translate(-494.385 -397.842)"/>
+          <rect id="圆角矩形_5" data-name="圆角矩形 5" class="cls-8" width="0.879" height="14.938" rx="0.439" transform="translate(22.956 61.41)"/>
+          <rect id="圆角矩形_5_拷贝_3" data-name="圆角矩形 5 拷贝 3" class="cls-8" width="0.879" height="14.938" rx="0.439" transform="translate(27.35 61.41)"/>
+          <rect id="圆角矩形_5_拷贝" data-name="圆角矩形 5 拷贝" class="cls-8" width="0.879" height="14.938" rx="0.439" transform="translate(37.894 61.41)"/>
+          <rect id="圆角矩形_5_拷贝_2" data-name="圆角矩形 5 拷贝 2" class="cls-8" width="0.879" height="14.938" rx="0.439" transform="translate(33.5 61.41)"/>
+          <rect id="圆角矩形_4" data-name="圆角矩形 4" class="cls-6" width="21.088" height="13.18" rx="2" transform="translate(20.32 75.468)"/>
+          <rect id="圆角矩形_4_拷贝" data-name="圆角矩形 4 拷贝" class="cls-6" width="17.574" height="4.393" rx="2" transform="translate(22.077 57.895)"/>
+        </g>
+        <g id="热气球_拷贝" data-name="热气球 拷贝" transform="translate(0 50.96)">
+          <path id="形状_1-2" data-name="形状 1" class="cls-6" d="M183.519,449.163c21.486,0,27.245,9.682,25,20.841s-19.443,28.483-19.443,28.483h-11.8s-13.423-12.323-18.748-27.093S162.033,449.163,183.519,449.163Z" transform="translate(-157.009 -449.03)"/>
+          <path id="形状_2-2" data-name="形状 2" class="cls-7" d="M189.3,449.129s9.432,1.972,8.333,22.23-4.861,27.093-4.861,27.093h2.778a49.846,49.846,0,0,0,11.11-34.735C205.7,446.586,189.3,449.129,189.3,449.129Z" transform="translate(-163.481 -448.996)"/>
+          <path id="形状_2_拷贝-2" data-name="形状 2 拷贝" class="cls-7" d="M186.682,449.292s-9.385,1.966-8.291,22.172,4.837,27.022,4.837,27.022h-2.764a49.782,49.782,0,0,1-11.055-34.643C170.363,446.755,186.682,449.292,186.682,449.292Z" transform="translate(-159.478 -449.029)"/>
+          <rect id="圆角矩形_5-2" data-name="圆角矩形 5" class="cls-8" width="0.696" height="12.505" rx="0.348" transform="translate(19.566 52.238)"/>
+          <rect id="圆角矩形_5_拷贝_3-2" data-name="圆角矩形 5 拷贝 3" class="cls-8" width="0.696" height="12.505" rx="0.348" transform="translate(23.036 52.238)"/>
+          <rect id="圆角矩形_5_拷贝-2" data-name="圆角矩形 5 拷贝" class="cls-8" width="0.696" height="12.505" rx="0.348" transform="translate(32.063 52.238)"/>
+          <rect id="圆角矩形_5_拷贝_2-2" data-name="圆角矩形 5 拷贝 2" class="cls-8" width="0.696" height="12.505" rx="0.348" transform="translate(28.593 52.238)"/>
+          <rect id="圆角矩形_4-2" data-name="圆角矩形 4" class="cls-6" width="17.358" height="11.114" rx="2" transform="translate(17.479 64.047)"/>
+          <rect id="圆角矩形_4_拷贝-2" data-name="圆角矩形 4 拷贝" class="cls-6" width="14.584" height="3.47" rx="1.735" transform="translate(18.87 49.455)"/>
+        </g>
+        <g id="箱子" transform="translate(26.353)">
+          <path id="形状_7" data-name="形状 7" class="cls-9" d="M350.744,532v59.75l-68.537,31.633L233,546.059Z" transform="translate(-223.334 -401.955)"/>
+          <path id="形状_8" data-name="形状 8" class="cls-9" d="M481.229,541.666,367,532v49.206l114.229-8.787Z" transform="translate(-239.591 -401.955)"/>
+          <path id="形状_3" data-name="形状 3" class="cls-10" d="M370,561.574V696.012l110.714-42.177V544Z" transform="translate(-239.955 -403.411)"/>
+          <path id="形状_5" data-name="形状 5" class="cls-11" d="M372,561.452l22.846,56.236,102.806-29.875L481.835,543Z" transform="translate(-240.198 -403.289)"/>
+          <path id="形状_4" data-name="形状 4" class="cls-12" d="M234,548l119.5,15.816V696.5L234.879,650.806Z" transform="translate(-223.456 -403.896)"/>
+          <path id="形状_6" data-name="形状 6" class="cls-10" d="M231.665,548,222,586.662l109.835,29.875,20.21-54.478Z" transform="translate(-222 -403.896)"/>
+          <path id="圆角矩形_6_拷贝_4" data-name="圆角矩形 6 拷贝 4" class="cls-13" d="M37.2,120.969l-.814-.311a1.8,1.8,0,0,1-.954-2.363l9.313-24.417L12.24,83.478,3.646,106.3A1.632,1.632,0,0,1,1.62,107.4l-.7-.267a1.632,1.632,0,0,1-.79-2.15L9.374,80.387l.182-.485.011-.029,9.712-25.831.011-.029.3-.809L39.061,1.428A2.177,2.177,0,0,1,41.215.013l.776.1a1.262,1.262,0,0,1,.946,1.835l-8.9,23.643,34.328,6.368,9.646-25.29a2.438,2.438,0,0,1,2.459-1.508l.9.118a1.4,1.4,0,0,1,1.14,2l-43,112.557a1.88,1.88,0,0,1-1.721,1.242A1.631,1.631,0,0,1,37.2,120.969Zm9.208-31.451L55.723,65.1,22.37,56.574,13.775,79.4ZM57.386,60.739,66.7,36.321,32.5,29.67,23.9,52.5Z" transform="translate(18.885 160.463)"/>
+          <circle id="椭圆_4" data-name="椭圆 4" class="cls-14" cx="14.059" cy="14.059" r="14.059" transform="translate(138.832 94.898)"/>
+          <circle id="椭圆_4_拷贝" data-name="椭圆 4 拷贝" class="cls-15" cx="20.649" cy="20.649" r="20.649" transform="translate(71.173 57.114)"/>
+          <circle id="椭圆_4_拷贝_2" data-name="椭圆 4 拷贝 2" class="cls-16" cx="26.8" cy="26.8" r="26.8" transform="translate(137.953)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

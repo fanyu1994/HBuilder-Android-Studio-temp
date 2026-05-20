@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.fanyutest.simpleDemo-mergeReleaseResources-48:/values-zh-rHK/values-zh-rHK.xml",
+            "outputFile": "dev.gtx.hdec.com.simpleDemo-mergeReleaseResources-48:/values-zh-rHK/values-zh-rHK.xml",
             "map": [
                 {
                     "source": "/Users/fanyu/.gradle/caches/9.3.1/transforms/a05b6f6de02fd178125edfc57f0611d2/transformed/jetified-lib.5plus.base-release/res/values-zh-rHK/values-zh-rHK.xml",

@@ -3,9 +3,9 @@ apply plugin: 'com.android.application'
 android {
     compileSdkVersion 35
     buildToolsVersion '35.0.0'
-    namespace 'com.example.fanyutest'
+    namespace 'dev.gtx.hdec.com'
     defaultConfig {
-        applicationId "com.example.fanyutest"
+        applicationId "dev.gtx.hdec.com"
         minSdkVersion 21
         targetSdkVersion 33
         versionCode 1
@@ -18,10 +18,10 @@ android {
     }
     signingConfigs {
         config {
-            keyAlias '__UNI__48D9140'
-            keyPassword 'jcNvHBhX'
-            storeFile file('db40a1522cf398c4e20089c38047977d.keystore')
-            storePassword 'jcNvHBhX'
+            keyAlias '__uni__610e205'
+            keyPassword 'etESrDVI'
+            storeFile file('509f0296aee975adb5b4f730e577215f.keystore')
+            storePassword 'etESrDVI'
             v1SigningEnabled true
             v2SigningEnabled true
         }

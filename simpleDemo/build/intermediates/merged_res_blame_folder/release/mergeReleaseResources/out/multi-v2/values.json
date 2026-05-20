@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.fanyutest.simpleDemo-mergeReleaseResources-48:/values/values.xml",
+            "outputFile": "dev.gtx.hdec.com.simpleDemo-mergeReleaseResources-48:/values/values.xml",
             "map": [
                 {
                     "source": "/Users/fanyu/.gradle/caches/9.3.1/transforms/b0a1cedd2f4b0f4a0008c8d4eebb525d/transformed/coordinatorlayout-1.1.0/res/values/values.xml",

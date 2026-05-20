@@ -37,8 +37,8 @@
                 <category android:name="android.intent.category.BROWSABLE" />
 
                 <data
-                    android:scheme="fanyutestapp"
-                    android:host="pages" />
+                    android:scheme="gtxapp"
+                    android:host="modules" />
             </intent-filter>
 
         </activity>
@@ -53,21 +53,11 @@
             android:screenOrientation="user"
             android:theme="@style/DCloudTheme"
             android:windowSoftInputMode="adjustResize">
-
-            <intent-filter>
-                <category android:name="android.intent.category.DEFAULT" />
-                <category android:name="android.intent.category.BROWSABLE" />
-
-                <action android:name="android.intent.action.VIEW" />
-
-                <data android:scheme=" " />
-            </intent-filter>
-
         </activity>
 
         <meta-data
             android:name="dcloud_appkey"
-            android:value="5af8611d5430944aaa90448808e359ae" />
+            android:value="98462913be2fbea46feedab27844cacb" />
 
     </application>
 

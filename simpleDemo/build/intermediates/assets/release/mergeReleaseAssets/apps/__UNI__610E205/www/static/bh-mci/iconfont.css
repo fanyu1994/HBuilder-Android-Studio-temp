@@ -1,0 +1,33 @@
+@font-face {
+  font-family: "bh-mci"; /* Project id 5010864 */
+  /* Color fonts */
+  src: 
+       url('~@/static/bh-mci/iconfont.woff2?t=1757556434916') format('woff2'),
+       url('~@/static/bh-mci/iconfont.woff?t=1757556434916') format('woff'),
+       url('~@/static/bh-mci/iconfont.ttf?t=1757556434916') format('truetype');
+}
+
+.bh-mci {
+  font-family: "bh-mci" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.bh-mci-a-302text:before {
+  content: "\e707";
+}
+
+.bh-mci-a-301Folder-two:before {
+  content: "\e708";
+}
+
+.bh-mci-a-304Sort_down:before {
+  content: "\e709";
+}
+
+.bh-mci-a-303Sort_up:before {
+  content: "\e70a";
+}
+

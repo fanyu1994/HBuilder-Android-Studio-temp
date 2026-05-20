@@ -1,0 +1,37 @@
+{
+  "id": "5010864",
+  "name": "标化-多色图标",
+  "font_family": "bh-mci",
+  "css_prefix_text": "bh-mci-",
+  "description": "多色图标",
+  "glyphs": [
+    {
+      "icon_id": "45405448",
+      "name": "302text",
+      "font_class": "a-302text",
+      "unicode": "e707",
+      "unicode_decimal": 59143
+    },
+    {
+      "icon_id": "45405447",
+      "name": "301Folder-two",
+      "font_class": "a-301Folder-two",
+      "unicode": "e708",
+      "unicode_decimal": 59144
+    },
+    {
+      "icon_id": "45405446",
+      "name": "304Sort_down",
+      "font_class": "a-304Sort_down",
+      "unicode": "e709",
+      "unicode_decimal": 59145
+    },
+    {
+      "icon_id": "45405445",
+      "name": "303Sort_up",
+      "font_class": "a-303Sort_up",
+      "unicode": "e70a",
+      "unicode_decimal": 59146
+    }
+  ]
+}

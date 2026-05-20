@@ -4,7 +4,7 @@
     "type": "COMPATIBLE_SCREEN_MANIFEST",
     "kind": "Directory"
   },
-  "applicationId": "com.example.fanyutest",
+  "applicationId": "dev.gtx.hdec.com",
   "variantName": "release",
   "elements": []
 }

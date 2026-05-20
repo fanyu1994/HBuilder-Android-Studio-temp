@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:2:1-74:12
-INJECTED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:2:1-74:12
-INJECTED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:2:1-74:12
-INJECTED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:2:1-74:12
+ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:2:1-64:12
+INJECTED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:2:1-64:12
+INJECTED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:2:1-64:12
+INJECTED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:2:1-64:12
 MERGED from [lib.5plus.base-release.aar] /Users/fanyu/.gradle/caches/9.3.1/transforms/a05b6f6de02fd178125edfc57f0611d2/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:2:1-281:12
 MERGED from [uniapp-v8-release.aar] /Users/fanyu/.gradle/caches/9.3.1/transforms/c5fd8b10727b55baed815864e60fc2bf/transformed/jetified-uniapp-v8-release/AndroidManifest.xml:20:1-35:12
 MERGED from [android-gif-drawable-1.2.29.aar] /Users/fanyu/.gradle/caches/9.3.1/transforms/3da213d566bf653d2d3da836f571702f/transformed/jetified-android-gif-drawable-1.2.29/AndroidManifest.xml:2:1-7:12
@@ -99,8 +99,8 @@ MERGED from [lib.5plus.base-release.aar] /Users/fanyu/.gradle/caches/9.3.1/trans
 	android:name
 		ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:4:22-64
 application
-ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:6:5-72:19
-INJECTED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:6:5-72:19
+ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:6:5-62:19
+INJECTED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:6:5-62:19
 MERGED from [lib.5plus.base-release.aar] /Users/fanyu/.gradle/caches/9.3.1/transforms/a05b6f6de02fd178125edfc57f0611d2/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:172:5-279:19
 MERGED from [lib.5plus.base-release.aar] /Users/fanyu/.gradle/caches/9.3.1/transforms/a05b6f6de02fd178125edfc57f0611d2/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:172:5-279:19
 MERGED from [uniapp-v8-release.aar] /Users/fanyu/.gradle/caches/9.3.1/transforms/c5fd8b10727b55baed815864e60fc2bf/transformed/jetified-uniapp-v8-release/AndroidManifest.xml:27:5-33:19
@@ -182,7 +182,7 @@ category#android.intent.category.LAUNCHER
 ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:29:17-77
 	android:name
 		ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:29:27-74
-intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:pages+data:scheme:fanyutestapp
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:modules+data:scheme:gtxapp
 ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:33:13-42:29
 action#android.intent.action.VIEW
 ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:34:17-69
@@ -197,13 +197,13 @@ ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/si
 	android:name
 		ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:37:27-75
 data
-ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:39:17-41:44
+ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:39:17-41:46
 	android:host
-		ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:41:21-41
+		ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:41:21-43
 	android:scheme
-		ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:40:21-50
+		ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:40:21-44
 activity#io.dcloud.PandoraEntryActivity
-ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:46:9-66:20
+ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:46:9-56:20
 	android:screenOrientation
 		ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:53:13-45
 	android:launchMode
@@ -222,14 +222,12 @@ ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/si
 		ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:54:13-47
 	android:name
 		ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:47:13-58
-intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:scheme: 
-ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:57:13-64:29
 meta-data#dcloud_appkey
-ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:68:9-70:64
+ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:58:9-60:64
 	android:value
-		ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:70:13-61
+		ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:60:13-61
 	android:name
-		ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:69:13-41
+		ADDED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:59:13-41
 uses-sdk
 INJECTED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml
@@ -591,7 +589,7 @@ ADDED from [lib.5plus.base-release.aar] /Users/fanyu/.gradle/caches/9.3.1/transf
 	android:name
 		ADDED from [lib.5plus.base-release.aar] /Users/fanyu/.gradle/caches/9.3.1/transforms/a05b6f6de02fd178125edfc57f0611d2/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:270:13-84
 uses-permission#android.permission.READ_EXTERNAL_STORAGE
-IMPLIED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:2:1-74:12 reason: io.dcloud.base requested WRITE_EXTERNAL_STORAGE
+IMPLIED from /Users/fanyu/code/HBuilderX/Android-SDK@5.05/HBuilder-Integrate-AS/simpleDemo/src/main/AndroidManifest.xml:2:1-64:12 reason: io.dcloud.base requested WRITE_EXTERNAL_STORAGE
 receiver#com.taobao.weex.WXGlobalEventReceiver
 ADDED from [uniapp-v8-release.aar] /Users/fanyu/.gradle/caches/9.3.1/transforms/c5fd8b10727b55baed815864e60fc2bf/transformed/jetified-uniapp-v8-release/AndroidManifest.xml:28:9-32:20
 	android:enabled
@@ -654,7 +652,7 @@ ADDED from [androidx.core:core:1.9.0] /Users/fanyu/.gradle/caches/9.3.1/transfor
 		ADDED from [androidx.core:core:1.9.0] /Users/fanyu/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
 	android:name
 		ADDED from [androidx.core:core:1.9.0] /Users/fanyu/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
-permission#com.example.fanyutest.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+permission#dev.gtx.hdec.com.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.9.0] /Users/fanyu/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
 	android:protectionLevel
 		ADDED from [androidx.core:core:1.9.0] /Users/fanyu/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
@@ -664,7 +662,7 @@ uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.9.0] /Users/fanyu/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
 	android:name
 		ADDED from [androidx.core:core:1.9.0] /Users/fanyu/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
-uses-permission#com.example.fanyutest.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission#dev.gtx.hdec.com.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.9.0] /Users/fanyu/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
 	android:name
 		ADDED from [androidx.core:core:1.9.0] /Users/fanyu/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
